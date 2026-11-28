@@ -22,15 +22,16 @@
     "source_name": "NDTV.IN"
   },
   {
-    "link": "https://www.amarujala.com/india-news/india-s-2047-aspirations-must-extend-beyond-economic-growth-says-shashi-tharoor-2026-11-29",
-    "title": "विकसित भारत: 2047 के विजन पर सांसद शशि थरूर ने रखी राय, बताया आर्थिक तरक्की के साथ क्या है जरूरी",
-    "description": "विकसित भारत: 2047 के विजन पर सांसद शशि थरूर ने रखी राय, बताया आर्थिक तरक्की के साथ क्या है जरूरी India's 2047 aspirations must extend beyond economic growth says shashi Tharoor",
+    "link": "https://www.tv9hindi.com/sports/cricket-news/ind-vs-nz-2nd-test-match-day-3-live-score-and-updates-india-vs-new-zealand-christchurch-3977629.html",
+    "title": "IND vs NZ 2nd Test Live: टीम इंडिया पर फॉलोऑन का खतरा, ध्रुव जुरेल पर सभी की नजर",
+    "description": "India vs New Zealand 2nd Test Match Day 3 Live: टीम इंडिया न्यूजीलैंड के खिलाफ टेस्ट सीरीज का दूसरा मैच क्राइस्टचर्च के हेगले ओवल मैदान पर खेला जा रहा है. आज इस मुकाबले का तीसरा दिन है.",
     "categories": [
-      "National"
+      "Breaking News",
+      "Sports"
     ],
-    "pub_date": "2026-11-28T21:37:17+00:00",
-    "image_url": null,
-    "source_name": "AMARUJALA.COM"
+    "pub_date": "2026-11-28T22:02:37+00:00",
+    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/11/ind-vs-nz-test-3.jpg",
+    "source_name": "TV9HINDI.COM"
   },
   {
     "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-11-29",
@@ -40,7 +41,42 @@
       "Breaking News",
       "National"
     ],
-    "pub_date": "2026-11-28T21:30:17+00:00",
+    "pub_date": "2026-11-28T22:00:14+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
+    "link": "https://www.aajtak.in/world/story/earthquake-hits-usa-california-tremors-felt-los-angeles-also-ntc-rmxk-dskc-2709210-2026-11-29?utm_source=rssfeed",
+    "title": "US: कैलिफोर्निया में 5.0 तीव्रता का भूकंप, लॉस एंजेलिस में भी झटके",
+    "description": "भूकंप के झटके इतने तेज थे कि इमारतों के हिलने और पेड़ों के झूलने के कारण लोग दुकानों से बाहर भागने लगे. लॉस एंजिल्स एयरपोर्ट के एक टर्मिनल में इमारत के हिलने से छत की टाइल्स नीचे गिर गईं.",
+    "categories": [
+      "Breaking News",
+      "World"
+    ],
+    "pub_date": "2026-11-28T21:57:17+00:00",
+    "image_url": null,
+    "source_name": "AAJTAK.IN"
+  },
+  {
+    "link": "https://www.indiatv.in/sports/cricket/ind-vs-nz-hagley-oval-christchurch-test-day-3-live-score-updates-and-hindi-commentary-india-vs-new-zealand-1257016",
+    "title": "IND vs NZ Christchurch Test Day 3 Live Score: टीम इंडिया पर फॉलोऑन का खतरा, तीसरे दिन का खेल हुआ शुरू",
+    "description": "भारत और न्यूजीलैंड के बीच दो मैचों की टेस्ट सीरीज का दूसरा मुकाबला क्राइस्टचर्च के हेगली ओवल में खेला जा रहा है, जिसमें मेजबान कीवी टीम की पकड़ काफी मजबूत दिख रही है।",
+    "categories": [
+      "Breaking News",
+      "Sports"
+    ],
+    "pub_date": "2026-11-28T21:57:00+00:00",
+    "image_url": "https://resize.indiatv.in/resize/newbucket/1200_675/2026/11/india-vs-new-zealand-6-1795902677.webp",
+    "source_name": "INDIATV.IN"
+  },
+  {
+    "link": "https://www.amarujala.com/india-news/india-s-2047-aspirations-must-extend-beyond-economic-growth-says-shashi-tharoor-2026-11-29",
+    "title": "विकसित भारत: 2047 के विजन पर सांसद शशि थरूर ने रखी राय, बताया आर्थिक तरक्की के साथ क्या है जरूरी",
+    "description": "विकसित भारत: 2047 के विजन पर सांसद शशि थरूर ने रखी राय, बताया आर्थिक तरक्की के साथ क्या है जरूरी India's 2047 aspirations must extend beyond economic growth says shashi Tharoor",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-11-28T21:37:17+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
   },
@@ -140,7 +176,6 @@
     "title": "UK में साइबर अटैक, सबसे अधिक खर्च करने वाले विभाग को बनाया निशाना",
     "description": "ब्रिटेन में इस साइबर अटैक का पहली बार पता गुरुवार रात चला था. ऐसे में विभाग की कई सेवाओं को ऑफलाइन कर दिया गया था. इस मामले की वहां गंभीरता से जांच की जा रही है.",
     "categories": [
-      "Breaking News",
       "World"
     ],
     "pub_date": "2026-11-28T19:11:40+00:00",
@@ -666,6 +701,7 @@
     "title": "ताइवान के लोकल चुनाव के रिजल्ट पर क्यों गड़ी थी दुनिया की नजरें? जानिए चीन को कैसे लगा झटका",
     "description": "ताइवान में सत्ताधारी पार्टी के प्रदर्शन से खुश एक कार्यकर्ता.",
     "categories": [
+      "Breaking News",
       "World"
     ],
     "pub_date": "2026-11-28T17:10:01+00:00",
@@ -2239,39 +2275,5 @@
     "pub_date": "2026-11-28T13:35:18+00:00",
     "image_url": "https://www.livehindustan.com/lh-img/smart/img/2026/11/28/1200x900/PTI10-02-2026-000353B-0_1795872683928_7lMG_1795872703595_gNqd_ce3a0698-c243-4021-93e3-acb1b49b8669_kTAJ.jpg",
     "source_name": "LIVEHINDUSTAN.COM"
-  },
-  {
-    "link": "https://www.patrika.com/cricket-news/india-u19-womens-asia-cup-bhavika-ahire-captain-squad-announced-21100187",
-    "title": "अंडर-19 महिला एशिया कप के लिए भारतीय टीम का ऐलान, भाविका अहिरे को मिली बड़ी जिम्मेदारी",
-    "description": "India U19 squad: संयुक्त अरब अमीरात (UAE) में होने वाले आगामी ACC U19 महिला एशिया कप के लिए 15 सदस्यीय भारतीय टीम का ऐलान कर दिया गया है। भाविका अहिरे को भारतीय महिला अंडर-19 टीम का कप्तान बनाया गया है, जबकि अनादी तागड़े को उप-कप्तान बनाया गया है।",
-    "categories": [
-      "Sports"
-    ],
-    "pub_date": "2026-11-28T13:32:26+00:00",
-    "image_url": "https://cms.patrika.com/wp-content/uploads/2026/11/Bhavika-Ahire.webp",
-    "source_name": "PATRIKA.COM"
-  },
-  {
-    "link": "https://hindi.oneindia.com/news/india/baby-rani-maurya-cabinet-minister-said-taking-rs-2000-is-not-corruption-response-to-bribe-complaint-1693613.html",
-    "title": "'2 हजार रुपये लेना भ्रष्टाचार नहीं है', रिश्वत की शिकायत पर ये क्या बोल गईं मंत्री बेबी रानी मौर्य? मची सनसनी",
-    "description": "Baby Rani Maurya: उत्तर प्रदेश सरकार की कैबिनेट मंत्री बेबी रानी मौर्य का एक बयान विवादों में आ गया है। हाथरस में आयोजित जन चौपाल के दौरान एक महिला ने आवास योजना का लाभ दिलाने के नाम पर रिश्वत मांगने की",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-11-28T13:31:16+00:00",
-    "image_url": "https://hindi.oneindia.com/img/2026/11/babyranimaurya1-94761795872577.jpg",
-    "source_name": "HINDI.ONEINDIA.COM"
-  },
-  {
-    "link": "https://www.aajtak.in/lifestyle/home-living/story/how-to-protect-wood-furniture-doors-windows-from-termites-home-care-tips-tricks-tvist-dskc-2706518-2026-11-28?utm_source=rssfeed",
-    "title": "महंगी नई लकड़ी में भी लग सकती है दीमक! बचाव के 5 तरीके जानें",
-    "description": "क्या महंगी नई लकड़ी भी दीमक की चपेट में आ सकती है? जी हां, बिल्कुल लग सकती है. अगर आपके घर में भी नए दरवाजे-खिड़कियां लगे हैं तो टेंशन फ्री ना रहें. उन्हें दीमाक के अटैक से बचाने के लिए कुछ तरीके अपनाने जरूरी हैं. आज हम आपको नए दरवाजे, खिड़कियों और फर्नीचर को दीमक से बचाने के 5 तरीके बताएंगे, जो बढ़ई ने बताए हैं.",
-    "categories": [
-      "Breaking News",
-      "Entertainment"
-    ],
-    "pub_date": "2026-11-28T13:30:11+00:00",
-    "image_url": null,
-    "source_name": "AAJTAK.IN"
   }
 ]
