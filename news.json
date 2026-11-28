@@ -22,17 +22,6 @@
     "source_name": "NDTV.IN"
   },
   {
-    "link": "https://www.amarujala.com/video/india-news/congress-mp-rakesh-rathore-strikes-a-rebellious-tone-rajendra-pal-gautam-offers-this-clarification-2026-11-29",
-    "title": "कांग्रेस सांसद राकेश राठौर के सुर हुए बगावती,राजेंद्र पाल गौतम ने दी ये सफाई!",
-    "description": "कांग्रेस सांसद राकेश राठौर के सुर हुए बगावती,राजेंद्र पाल गौतम ने दी ये सफाई!",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-11-28T21:15:30+00:00",
-    "image_url": null,
-    "source_name": "AMARUJALA.COM"
-  },
-  {
     "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-11-29",
     "title": "पढ़ें 29 नवम्बर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
     "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
@@ -40,7 +29,18 @@
       "Breaking News",
       "National"
     ],
-    "pub_date": "2026-11-28T21:00:13+00:00",
+    "pub_date": "2026-11-28T21:30:17+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
+    "link": "https://www.amarujala.com/video/india-news/congress-mp-rakesh-rathore-strikes-a-rebellious-tone-rajendra-pal-gautam-offers-this-clarification-2026-11-29",
+    "title": "कांग्रेस सांसद राकेश राठौर के सुर हुए बगावती,राजेंद्र पाल गौतम ने दी ये सफाई!",
+    "description": "कांग्रेस सांसद राकेश राठौर के सुर हुए बगावती,राजेंद्र पाल गौतम ने दी ये सफाई!",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-11-28T21:15:30+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
   },
@@ -1226,7 +1226,6 @@
     "title": "BJP के 22 राज्यों में 11 महिला CM हों, परिसीमन और महिला आरक्षण के मुद्दे पर AAP की मांग",
     "description": "परिसीमन के मसले पर जारी सियासत के बीच AAP ने विधायिका और शीर्ष पदों में महिलाओं को 50 फीसदी आरक्षण की मांग की है। साथ ही परिसीमन से प्रतिनिधित्व प्रभावित होने की चिंता जताई।",
     "categories": [
-      "Breaking News",
       "National"
     ],
     "pub_date": "2026-11-28T15:29:39+00:00",
