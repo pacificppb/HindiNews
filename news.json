@@ -22,6 +22,18 @@
     "source_name": "NDTV.IN"
   },
   {
+    "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-11-29",
+    "title": "पढ़ें 29 नवम्बर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
+    "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
+    "categories": [
+      "Breaking News",
+      "National"
+    ],
+    "pub_date": "2026-11-28T21:00:13+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
     "link": "https://www.aajtak.in/india/news/story/prakash-raj-says-dmk-stalin-decision-on-delimitation-bill-backstabbing-ntc-rmxk-dskc-2709208-2026-11-29?utm_source=rssfeed",
     "title": "&#039;क्या यह विश्वासघात नहीं है?&#039;, प्रकाश राज ने DMK के फैसले पर उठाए सवाल",
     "description": "डीएमके का कहना है कि उन्होंने अपना स्टैंड नहीं बदला है. पार्टी हमेशा से निष्पक्ष परिसीमन की मांग करती रही है. पार्टी  परिसीमन रोकने के पक्ष में नहीं है, बल्कि चाहती है कि तमिलनाडु को इसका नुकसान ना हो.",
@@ -35,7 +47,7 @@
   },
   {
     "link": "https://www.aajtak.in/sports/cricket/story/india-vs-new-zealand-2nd-test-live-cricket-score-ind-vs-nz-day-3-match-tspoa-dskc-2708696-2026-11-29?utm_source=rssfeed",
-    "title": "LIVE: टीम इंडिया पर फॉलोऑन का खतरा, पुछल्ले बल्लेबाज करेंगे कमाल?",
+    "title": "LIVE: भारत पर फॉलोऑन का खतरा, पुछल्ले बल्लेबाज करेंगे कमाल?",
     "description": "India vs New Zealand 2nd Test Day 3 Live Score: क्राइस्टचर्च के हेगले ओवल में भारत और न्यूजीलैंड टेस्ट सीरीज के दूसरे मुकाबले में आमने-सामने हैं. न्यूजीलैंड की टीम की पहली पारी में 356 रन सिमट गई. जवाब में भारतीय बल्लेबाज पहली पारी में कुछ खास प्रदर्शन नहीं कर पाए.",
     "categories": [
       "Breaking News",
@@ -44,18 +56,6 @@
     "pub_date": "2026-11-28T20:46:03+00:00",
     "image_url": null,
     "source_name": "AAJTAK.IN"
-  },
-  {
-    "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-11-29",
-    "title": "पढ़ें 29 नवम्बर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
-    "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
-    "categories": [
-      "Breaking News",
-      "National"
-    ],
-    "pub_date": "2026-11-28T20:30:19+00:00",
-    "image_url": null,
-    "source_name": "AMARUJALA.COM"
   },
   {
     "link": "https://www.aajtak.in/india/news/story/sonia-gandhi-citizenship-voter-roll-name-delhi-police-ntc-rmxk-dskc-2709206-2026-11-29?utm_source=rssfeed",
@@ -647,7 +647,6 @@
     "title": "ताइवान के लोकल चुनाव के रिजल्ट पर क्यों गड़ी थी दुनिया की नजरें? जानिए चीन को कैसे लगा झटका",
     "description": "ताइवान में सत्ताधारी पार्टी के प्रदर्शन से खुश एक कार्यकर्ता.",
     "categories": [
-      "Breaking News",
       "World"
     ],
     "pub_date": "2026-11-28T17:10:01+00:00",
