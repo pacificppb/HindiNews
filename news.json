@@ -11,17 +11,6 @@
     "source_name": "AMARUJALA.COM"
   },
   {
-    "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-01",
-    "title": "पढ़ें 1 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
-    "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-01T07:00:13+00:00",
-    "image_url": null,
-    "source_name": "AMARUJALA.COM"
-  },
-  {
     "link": "https://www.amarujala.com/india-news/maharashtra-hindi-news-updates-mumbai-bmc-nagpur-pune-education-politics-crime-cm-fadnavis-gadkari-2026-12-01",
     "title": "महाराष्ट्र अपडेट: पुणे में दोपहिया शोरूम में लगी भीषण आग, दमकलकर्मियों ने समय रहते पाया काबू; टला बड़ा हादसा",
     "description": "महाराष्ट्र अपडेट: पुणे में दोपहिया शोरूम में लगी भीषण आग, दमकलकर्मियों ने समय रहते पाया काबू; टला बड़ा हादसा Maharashtra hindi news updates mumbai bmc nagpur pune education politics crime cm fadnavis gadkari",
@@ -33,11 +22,22 @@
     "source_name": "AMARUJALA.COM"
   },
   {
-    "link": "https://www.livehindustan.com/national/kiren-rijiju-and-rahul-conversation-over-delimitation-bill-at-makar-dwar-in-parliament-201796064899323.html",
-    "title": "आप तो दिल से हमारे साथ, किरेन रिजिजू से बोले राहुल गांधी; परिसीमन पर वोटिंग से पहले बातचीत",
-    "description": "इस दौरान राहुल गांधी ने केंद्रीय मंत्री ने यहां तक कह डाला कि आप तो दिल से हमारे साथ हैं। वहीं, केंद्रीय मंत्री रिजिजू ने राहुल गांधी से बिल के समर्थन में वोट डालने के लिए कहा।",
+    "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-01",
+    "title": "पढ़ें 1 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
+    "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
     "categories": [
       "Breaking News",
+      "National"
+    ],
+    "pub_date": "2026-11-30T19:30:56+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
+    "link": "https://www.livehindustan.com/national/kiren-rijiju-and-rahul-conversation-over-delimitation-bill-at-makar-dwar-in-parliament-201796064899323.html",
+    "title": "850 सीटों पर संसद परिसर में राहुल गांधी-किरेन रिजिजू आमने-सामने, परिसीमन पर क्या बातचीत",
+    "description": "इस दौरान राहुल गांधी ने केंद्रीय मंत्री ने यहां तक कह डाला कि आप तो दिल से हमारे साथ हैं। वहीं, केंद्रीय मंत्री रिजिजू ने राहुल गांधी से बिल के समर्थन में वोट डालने के लिए कहा।",
+    "categories": [
       "National"
     ],
     "pub_date": "2026-11-30T19:06:15+00:00",
@@ -1687,7 +1687,6 @@
     "title": "टीएमसी के दोनों गुटों के बीच व्हिप वार, किसका आदेश मानें सांसद? बागी और वफादार दोनों असमंजस में",
     "description": "संसद के विशेष सत्र के बीच तृणमूल कांग्रेस (TMC) के भीतर व्हिप को लेकर घमासान छिड़ गया है। ममता बनर्जी के नेतृत्व वाले TMC गुट और पार्टी से अलग हुए 20 बागी सांसदों के समूह ने अलग-अलग व्हिप जारी किए हैं।",
     "categories": [
-      "Breaking News",
       "National",
       "Political"
     ],
