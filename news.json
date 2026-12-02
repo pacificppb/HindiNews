@@ -11,17 +11,6 @@
     "source_name": "AMARUJALA.COM"
   },
   {
-    "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-03",
-    "title": "पढ़ें 3 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
-    "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-03T07:00:13+00:00",
-    "image_url": null,
-    "source_name": "AMARUJALA.COM"
-  },
-  {
     "link": "https://www.amarujala.com/india-news/delimitation-women-reservation-bill-cross-voting-nine-opposition-mps-misha-bharti-pappu-yadav-rjd-aap-2026-12-03",
     "title": "परिसीमन बिल: किन सांसदों ने की क्रॉस वोटिंग, हो गया साफ? सरकार के पक्ष में निर्दलीयों ने भी बदला इरादा",
     "description": "परिसीमन बिल: किन सांसदों ने की क्रॉस वोटिंग, हो गया साफ? सरकार के पक्ष में निर्दलीयों ने भी बदला इरादा delimitation-women-reservation-bill-cross-voting-nine-opposition-mps-misha-bharti-pappu-yadav-rjd-aap",
@@ -29,6 +18,18 @@
       "National"
     ],
     "pub_date": "2026-12-03T06:47:45+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
+    "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-03",
+    "title": "पढ़ें 3 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
+    "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
+    "categories": [
+      "Breaking News",
+      "National"
+    ],
+    "pub_date": "2026-12-02T19:30:30+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
   },
@@ -111,6 +112,40 @@
     "source_name": "TV9HINDI.COM"
   },
   {
+    "link": "https://ndtv.in/india/bangladeshi-infiltration-and-human-trafficking-network-uncovered-nia-nabs-two-accused-from-kerala-12409308#publisher=newsstand",
+    "title": "नदी पार कर भारत में कराते थे घुसपैठ, NIA ने मानव तस्करी गिरोह के दो सदस्य गिरफ्तार किए",
+    "description": "बांग्लादेश के घुसपैठ मामले में NIA ने बड़ा एक्शन किया है.",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-02T18:21:18+00:00",
+    "image_url": "https://c.ndtvimg.com/2026-12/sc6oxkayd_delhi_625x300_02_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "source_name": "NDTV.IN"
+  },
+  {
+    "link": "https://ndtv.in/india/police-raid-hostel-at-gujarat-s-pdeu-university-three-foreign-students-fail-drug-test-12409299#publisher=newsstand",
+    "title": "गुजरात की PDEU यूनिवर्सिटी के हॉस्टल में पुलिस का छापा, ड्रग्स टेस्ट में फेल हुए तीन विदेशी छात्र",
+    "description": "युवाओं को नशे की लत से बचाने के लिए गुजरात सरकार के नशा विरोधी अभियान के तहत पुलिस ने पिछले कुछ हफ्तों में विभिन्न कॉलेजों और शिक्षण संस्थानों में गुप्त सर्वे किया था. इसी दौरान संदिग्ध छात्रों की पहचान की गई और बाद में PDEU हॉस्टल में अचानक छापेमारी की गई.",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-02T18:17:57+00:00",
+    "image_url": "https://c.ndtvimg.com/2026-12/e14yb890f_drug-test_625x300_02_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "source_name": "NDTV.IN"
+  },
+  {
+    "link": "https://ndtv.in/india/gaddar-par-aar-paar-rjd-tmc-sp-cross-voting-parliament-bill-voting-12409208#publisher=newsstand",
+    "title": "गद्दार पर आर-पार: RJD से TMC और SP तक, क्रॉस वोटिंग पर अपनों ने ही खोल दी पोल",
+    "description": "लोकसभा में परिसीमन बिल दो तिहाई बहुमत से पास हो गया.",
+    "categories": [
+      "Breaking News",
+      "National"
+    ],
+    "pub_date": "2026-12-02T18:17:06+00:00",
+    "image_url": "https://c.ndtvimg.com/2026-12/j113s0wqo_lok-sabha_625x300_02_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "source_name": "NDTV.IN"
+  },
+  {
     "link": "https://www.tv9hindi.com/sports/cricket-news/rinku-singh-priya-saroj-wedding-mehendi-ceremony-photos-videos-viral-3981573.html",
     "title": "दुल्हन बनने को तैयार सांसद प्रिया सरोज, हाथों में रची क्रिकेटर रिंकू सिंह के नाम की मेहंदी, Video",
     "description": "Rinku Singh Priya Saroj Wedding: रिंकू सिंह और प्रिया सरोज जल्द ही शादी के बंधन में बंधने जा रहे हैं. इसी बीच मेहंदी की रस्म से जुड़े फोटोज और वीडियो सोशल मीडिया पर जमकर वायरल हो रहे हैं.",
@@ -157,6 +192,17 @@
     "pub_date": "2026-12-02T18:06:40+00:00",
     "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/karnataka-news-1.jpg",
     "source_name": "TV9HINDI.COM"
+  },
+  {
+    "link": "https://ndtv.in/career/ips-ankit-sakni-success-story-first-tribal-officer-bijapur-chhattisgarh-12409269#publisher=newsstand",
+    "title": "नक्सलियों के गढ़ से निकला पहला IPS, अंकित सकनी कौन? UPSC में AIR-816 लाकर बने आईपीएस",
+    "description": "ips ankit sakni success story first tribal officer bijapur chhattisgarh",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-02T18:03:56+00:00",
+    "image_url": "https://c.ndtvimg.com/2026-12/w2v1uz3lg_ips-ankit-sakni-success-story-first-tribal-officer-bijapur-chhattisgarh_625x300_02_December_26.jpeg",
+    "source_name": "NDTV.IN"
   },
   {
     "link": "https://www.tv9hindi.com/entertainment/ott/koffee-with-karan-9-sharvari-wagh-vicky-katrina-relationship-vedang-raina-breakup-confirmation-3981559.html",
@@ -239,6 +285,18 @@
     "source_name": "TV9HINDI.COM"
   },
   {
+    "link": "https://ndtv.in/india/cm-yogi-gets-emotional-mother-thirteenth-day-ritual-pays-tribute-in-ancestral-village-panchur-12409187#publisher=newsstand",
+    "title": "मां की तेरहवीं में भावुक हुए सीएम योगी, पैतृक गांव पंचूर में दी श्रद्धांजलि",
+    "description": "मां की तेरहवीं में शामिल होने पैतृक गांव पहुंचे योगी.",
+    "categories": [
+      "Breaking News",
+      "National"
+    ],
+    "pub_date": "2026-12-02T17:41:23+00:00",
+    "image_url": "https://c.ndtvimg.com/2026-12/9kiabw9cd_utarr-prdesh_625x300_02_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "source_name": "NDTV.IN"
+  },
+  {
     "link": "https://www.aajtak.in/lifestyle/home-living/story/how-to-clean-greasy-gas-stove-knobs-without-scrubbing-kitchen-hacks-chipchipe-knob-ko-kaise-karen-saaf-tvisp-dskc-2699470-2026-12-02?utm_source=rssfeed",
     "title": "गैस चूल्हे के नॉब पर जम गई है जिद्दी चिकनाई? बिना रगड़े ऐसे करें साफ",
     "description": "अगर आपके गैस स्टोव का नॉब भी बहुत ही गंदा, चिपचिपा और ग्रीसी हो गया है जिसकी वजह से कई बार वो ठीक से काम नहीं कर पाता और हाथ में फिसलता है तो उसे बदलने से पहले एक बार अच्छे से साफ करके देखिए. यहां हम आपको नॉब की सफाई के कुछ असरदार तरीके बता रहे हैं.",
@@ -248,6 +306,18 @@
     "pub_date": "2026-12-02T17:40:05+00:00",
     "image_url": null,
     "source_name": "AAJTAK.IN"
+  },
+  {
+    "link": "https://ndtv.in/india/ghaziabad-newlywed-woman-death-dowry-murder-indirapuram-pragya-shukla-12409086#publisher=newsstand",
+    "title": "पैर जमीन पर तो फंदे पर कैसे लटकी प्रज्ञा? शादी के 7वें दिन ही दुल्हन की मौत, अलमारी की रॉड से लटका मिला शव",
+    "description": "प्रज्ञा शुक्ला की शादी शिवम पाठक से 25 नवंबर को ही हुई थी.",
+    "categories": [
+      "Breaking News",
+      "National"
+    ],
+    "pub_date": "2026-12-02T17:39:46+00:00",
+    "image_url": "https://c.ndtvimg.com/2026-12/c42sq8k0h_ghaziabad-police_625x300_02_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "source_name": "NDTV.IN"
   },
   {
     "link": "https://navbharattimes.indiatimes.com/india/dmk-kanimozhi-delimitation-bill-support-mahua-moitra-priyanka-chaturvedi-congress-protest-india-alliance-rift/articleshow/136384935.cms",
@@ -414,18 +484,6 @@
     "pub_date": "2026-12-02T17:17:28+00:00",
     "image_url": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/02/1796231496145/sizes/qazi-touqeer-and-wife-hifsa-social-media-photo-ce9015-hero.webp",
     "source_name": "PRABHATKHABAR.COM"
-  },
-  {
-    "link": "https://ndtv.in/india/ghaziabad-newlywed-woman-death-dowry-murder-indirapuram-pragya-shukla-12409086#publisher=newsstand",
-    "title": "पैर जमीन पर तो फंदे पर कैसे लटकी प्रज्ञा? शादी के 7वें दिन ही दुल्हन की मौत, अलमारी की रॉड से लटका मिला शव",
-    "description": "प्रज्ञा शुक्ला की शादी शिवम पाठक से 25 नवंबर को ही हुई थी.",
-    "categories": [
-      "Breaking News",
-      "National"
-    ],
-    "pub_date": "2026-12-02T17:16:06+00:00",
-    "image_url": "https://c.ndtvimg.com/2026-12/c42sq8k0h_ghaziabad-police_625x300_02_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-    "source_name": "NDTV.IN"
   },
   {
     "link": "https://www.prabhatkhabar.com/national/delimitation-bill-rajya-sabha-magic-number-163-nda-likely-to-get-170",
@@ -1588,6 +1646,7 @@
     "title": "राजनाथ सिंह से लेकर राजा भैया तक… CM योगी की मां की तेरहवीं में जुटे सियासी दिग्गज, दी श्रद्धांजलि",
     "description": "सीएम योगी आदित्यनाथ की मां सावित्री देवी की तेरहवीं पौड़ी गढ़वाल स्थित उनके पैत्रिक गांव पंचूर में हुई. इस भावुक अवसर पर उत्तराखंड और उत्तर प्रदेश के तमाम सियासी दिग्गज मौजूद रहे.",
     "categories": [
+      "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-02T14:32:33+00:00",
@@ -2249,65 +2308,6 @@
     ],
     "pub_date": "2026-12-02T13:38:32+00:00",
     "image_url": "https://www.livehindustan.com/lh-img/smart/img/2026/12/02/1200x900/ANI-20261202500-0_1796218678749_xe2M_1796218684903_pmb5_7f871e86-797e-4efa-9104-43044c947bca_IQN6.jpg",
-    "source_name": "LIVEHINDUSTAN.COM"
-  },
-  {
-    "link": "https://www.aajtak.in/india/politics/story/pm-narendra-modi-rajya-sabha-debate-april-delimitation-bill-ntcppl-dskc-2712595-2026-12-02?utm_source=rssfeed",
-    "title": "&#039;मोदी के दिन पूरे हुए...&#039;, PM ने बताया अप्रैल में बिल गिरने पर कैसे उड़ा मजाक",
-    "description": "प्रधानमंत्री नरेंद्र मोदी ने राज्यसभा में परिसीमन बिल पर बोलते हुए कहा कि जब अप्रैल में परिसीमन और महिला आरक्षण से जुड़े बिल गिर गए थे तो कुछ लोगों में खुशियों की लहर फैल गयी. मोदी हार गया. मोदी की पराजय हो गई. अब दिन पूरे हो गए. इस तरह की बातें होने लगी.",
-    "categories": [
-      "National",
-      "Political"
-    ],
-    "pub_date": "2026-12-02T13:37:43+00:00",
-    "image_url": null,
-    "source_name": "AAJTAK.IN"
-  },
-  {
-    "link": "https://www.livehindustan.com/national/two-rjd-mps-pulled-off-quite-stunt-tore-up-a-copy-of-delimitation-bill-to-register-their-protest-201796215668467.html",
-    "title": "परिसीमन बिल की कॉपी फाड़ी, फिर चुपके से किया सपोर्ट; RJD के दो सांसदों ने गजब कर दिया",
-    "description": "परिसीमन बिल पर कल लोकसभा में हुई वोटिंग को लेकर राष्ट्रीय जनता दल में एक बड़ा बवाल हो गया है। पार्टी के दो सांसदों ने लोकसभा में तो बिल की कॉपी फाड़कर इसका विरोध किया था, लेकिन जब बात वोटिंग की आई, तो वह उसका समर्थन कर आए।",
-    "categories": [
-      "Breaking News",
-      "National"
-    ],
-    "pub_date": "2026-12-02T13:35:10+00:00",
-    "image_url": "https://www.livehindustan.com/lh-img/smart/img/2026/12/02/1200x900/RJD_1796218304017_Lf3E_1796218310288_CpYd_f219a61e-e333-4ac7-9a5b-3a8109b0338d_lKBm.jpg",
-    "source_name": "LIVEHINDUSTAN.COM"
-  },
-  {
-    "link": "https://www.aajtak.in/auto/news/story/jsw-combat-suv-launch-india-tomorrow-what-to-expect-auam-dskc-2712596-2026-12-02?utm_source=rssfeed",
-    "title": "2 करोड़ की लगी थी बोली... कल लॉन्च होगी देसी कंपनी की पहली SUV",
-    "description": "जेएसडब्लू आधिकारिक रूप से अपनी एसयूवी को लॉन्च करने वाली है. ये ग्लोबल मार्केट में आने वाली जेटूर टी2 का रिब्रांडेड वर्जन है. इसमें हाइब्रिड पावरट्रेन मिल सकता है. कंपनी ने अभी इस कार के फीचर्स और कीमत का ऐलान नहीं किया है. इसका एक खास वेरिएंट पायनियर्स 500 भी लॉन्च होगा, जो सिर्फ 500 लोगों को मिलेगा.",
-    "categories": [
-      "Breaking News",
-      "Technology"
-    ],
-    "pub_date": "2026-12-02T13:34:40+00:00",
-    "image_url": null,
-    "source_name": "AAJTAK.IN"
-  },
-  {
-    "link": "https://www.livehindustan.com/national/in-april-they-said-modi-defeated-modi-finished-pm-modi-sharp-attack-on-opposition-rahul-gandhi-201796218178056.html",
-    "title": "अप्रैल में तो कहा गया मोदी हार गया, दिन पूरे हो गए; पीएम मोदी ने विपक्ष पर साधा निशाना",
-    "description": "राज्यसभा में संविधान संशोधन विधेयक पर बोलते हुए पीएम मोदी ने एक बार फिर विपक्ष को निशाने पर लिया। उन्होंने कहा कि अप्रैल में प्रधानमंत्री नरेंद्र मोदी के खत्म होने की बात कही…",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-02T13:33:49+00:00",
-    "image_url": "https://www.livehindustan.com/lh-img/smart/img/2026/12/02/1200x900/ANI-20261202509-0_1796218378184_dU6y_1796218395833_gFu0_00d4ffca-6561-4d4b-8f6f-2973f8429332_8Fzs.jpg",
-    "source_name": "LIVEHINDUSTAN.COM"
-  },
-  {
-    "link": "https://www.livehindustan.com/national/pm-narendra-modi-attacks-rahul-gandhi-over-delimitation-bill-rajya-sabha-debate-201796217929293.html",
-    "title": "'जो महलों में पैदा हुए लोग हैं, वो दूसरों का मान-सम्मान करना नहीं जानते', PM का राहुल गांधी पर तीखा हमला",
-    "description": "Delimitation Bill Rajya Sabha Debate: प्रधानमंत्री ने कहा कि हमारे संस्कार बहुत बलवान हैं। हमारे संस्कार ऐसी भाषा पर रोक लगाते हैं। अप्रैल में बिल गिरा लेकिन हमने किसी को गद्दार नहीं कहा।",
-    "categories": [
-      "Breaking News",
-      "National"
-    ],
-    "pub_date": "2026-12-02T13:30:30+00:00",
-    "image_url": "https://www.livehindustan.com/lh-img/smart/img/2026/12/02/1200x900/PM_Modi_1796218154580_rZ44_1796218160988_7RhL_9a3b168d-9c5c-4676-a22f-ecd3898ab606_WQb3.jpg",
     "source_name": "LIVEHINDUSTAN.COM"
   }
 ]
