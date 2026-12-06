@@ -1,8 +1,64 @@
 [
   {
+    "link": "https://www.tv9hindi.com/technology/google-mozilla-p256-cryptography-security-change-nsa-warning-chrome-3985104.html",
+    "title": "NSA की चेतावनी के बाद Google-Mozilla का बड़ा कदम, बदलने जा रहा इंटरनेट सिक्योरिटी सिस्टम",
+    "description": "NSA की चेतावनी के बाद Google और Mozilla P-256 तकनीक हटाने की तैयारी में हैं. Chrome और Firefox में बदलाव कर कंपनियां आने वाले समय में पावरफुल क्वांटम कंप्यूटर से इंटरनेट डेटा को सेफ रखना चाहती हैं.",
+    "categories": [
+      "Technology"
+    ],
+    "pub_date": "2026-12-06T14:00:38+00:00",
+    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/google-firefox.jpg",
+    "source_name": "TV9HINDI.COM"
+  },
+  {
+    "link": "https://hindi.oneindia.com/news/entertainment/tanushree-dutta-warns-said-i-wont-sit-quiet-anymore-iam-going-to-fight-whom-she-take-legal-action-1698953.html",
+    "title": "'अब चुप नहीं बैठूंगी, जंग लड़ने जा रही हूं', तनुश्री दत्ता ने दी चेतावनी, किसके खिलाफ करेंगी कानूनी कार्रवाई?",
+    "description": "Tanushree Dutta: बॉलीवुड एक्ट्रेस तनुश्री दत्ता एक बार फिर अपनी सोशल मीडिया पोस्ट को लेकर सुर्खियों में हैं। 'आशिक बनाया आपने' और 'ढोल' जैसी फिल्मों में नजर आ चुकीं एक्ट्रेस ने हाल ही में अपने खिलाफ चल रहे कथित दुष्प्रचार और",
+    "categories": [
+      "Entertainment"
+    ],
+    "pub_date": "2026-12-06T14:00:01+00:00",
+    "image_url": "https://hindi.oneindia.com/img/2026/12/tanushreedutta1-68811796565209.jpg",
+    "source_name": "HINDI.ONEINDIA.COM"
+  },
+  {
+    "link": "https://www.tv9hindi.com/entertainment/bollywood-news/diljit-dosanjh-lucknow-concert-bride-to-be-attends-show-in-lehenga-hours-before-her-wedding-3985165.html",
+    "title": "फेरे हैं मेरे 12 बजे…शादी छोड़ दिलजीत दोसांझ के लखनऊ कॉन्सर्ट में पहुंची दुल्हन, सिंगर बोले- ए दूल्हा भैया कहां हो",
+    "description": "दिलजीत दोसांझ ने ऑरा इंडिया टूर के तहत लखनऊ में शनिवार रात कॉन्सर्ट किया. इस कॉन्सर्ट में एक लड़की पहुंची थी, जिसकी शादी शनिवार को ही कुछ घंटे में होनी थी. ये बात जानकर दिलजीत भी हैरान रह गए.",
+    "categories": [
+      "Entertainment"
+    ],
+    "pub_date": "2026-12-06T13:57:53+00:00",
+    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/diljit-dosanjh-lucknow-concert.jpg",
+    "source_name": "TV9HINDI.COM"
+  },
+  {
+    "link": "https://ndtv.in/india/rahul-gandhi-alleges-new-delimitation-law-may-freeze-sc-st-representation-kiren-rijiju-hits-back-12425710#publisher=newsstand",
+    "title": "'परिसीमन कानून दलितों-आदिवासियों का हक छीन लेगा'... राहुल गांधी ने लगाया आरोप, किरेन रिजिजू ने किया पलटवार",
+    "description": "परिसीमन कानून पर राहुल बनाम केंद्र, आरक्षित सीटों को लेकर छिड़ी नई बहस",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-06T13:55:04+00:00",
+    "image_url": "https://c.ndtvimg.com/2026-12/7da9nnlsn_kiren-rijiju_625x300_06_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "source_name": "NDTV.IN"
+  },
+  {
+    "link": "https://ndtv.in/career/ips-shruti-srivastava-prayagraj-adcp-interesting-life-story-12422982#publisher=newsstand",
+    "title": "IPS श्रुति श्रीवास्तव कभी बनना चाहती थीं एस्ट्रोनॉट, किस्मत ने बनाया UP पुल‍िस की लेडी स‍िंघम?",
+    "description": "IPS श्रुति श्रीवास्तव के अनसुने किस्से: पहली बार पुलिस थाने पहुंचीं तो घबरा गई थीं, तीसरे प्रयास में बनीं IPS",
+    "categories": [
+      "Breaking News",
+      "National"
+    ],
+    "pub_date": "2026-12-06T13:53:41+00:00",
+    "image_url": "https://c.ndtvimg.com/2026-12/ilin4rla9_ips-shruti-srivastava-prayagraj-adcp-interesting-life-story_625x300_05_December_26.jpeg",
+    "source_name": "NDTV.IN"
+  },
+  {
     "link": "https://www.tv9hindi.com/india/mamata-banerjee-supreme-court-election-commissioners-appointment-law-delimitation-3985161.html",
     "title": "चुनाव आयुक्तों की नियुक्ति से जुड़े कानून के विरोध में ममता, सुप्रीम कोर्ट में दी चुनौती",
-    "description": "ममता बनर्जी ने चुनाव आयुक्तों की नियुक्ति से जुड़े 2023 के कानून के खिलाफ सुप्रीम कोर्ट में हस्तक्षेप की मांग की है. उनका कहना है कि इससे चुनाव आयोग की स्वतंत्रता कमजोर होती है.",
+    "description": "ममता बनर्जी ने चुनाव आयुक्तों की नियुक्ति से जुड़े 2023 के कानून के खिलाफ सुप्रीम कोर्ट से हस्तक्षेप की मांग की है. उनका कहना है कि इससे चुनाव आयोग की स्वतंत्रता कमजोर होती है.",
     "categories": [
       "National"
     ],
@@ -79,6 +135,17 @@
     "source_name": "TV9HINDI.COM"
   },
   {
+    "link": "https://ndtv.in/jobs/uppsc-pcs-pre-2026-exam-concluded-paper-analysis-upsc-pattern-attendance-official-data-hindi-12425644#publisher=newsstand",
+    "title": "UPPSC PCS Prelims 2026: परीक्षा देकर निकले छात्रों ने कहा-'रटने वाले दिन गए, अब गहराई से पढ़ना होगा'",
+    "description": "परीक्षा केंद्रों की व्यवस्था को लेकर लगभग सभी अभ्यर्थियों ने संतोष व्यक्त किया.",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-06T13:34:40+00:00",
+    "image_url": "https://c.ndtvimg.com/2026-06/e7v6pv6o_upsc-exam_625x300_11_June_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+    "source_name": "NDTV.IN"
+  },
+  {
     "link": "https://www.livehindustan.com/national/pm-modi-in-tamil-nadu-bjp-defeated-in-ladakh-top-5-evening-news-201796562555614.html",
     "title": "पीएम मोदी ने की पूजा-अर्चना, लद्दाख में बीजेपी को मात; शाम की पांच बड़ी खबरें",
     "description": "प्रधानमंत्री नरेन्द्र मोदी रविवार को तमिलनाडु के मदुरै पहुंचे। यहां पहुंचने के बाद पीएम मोदी ने तिरुप्परनकुंद्रम पहाड़ी के इस शिला स्तंभ पर फूल भी बरसाये। पढ़िए आज शाम की पांच बड़ी खबरें...",
@@ -100,6 +167,17 @@
     "pub_date": "2026-12-06T13:32:19+00:00",
     "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/untitled-design-2026-12-06t190109.333.jpg",
     "source_name": "TV9HINDI.COM"
+  },
+  {
+    "link": "https://ndtv.in/gujarat-news/blind-school-student-killed-after-garbage-vehicle-reverses-into-him-in-gandhinagar-cctv-captures-tragic-incident-12425640#publisher=newsstand",
+    "title": "गांधीनगर में ब्लाइंड स्कूल में कचरा टेम्पो ने 14 साल के छात्र को कुचला, हुई दर्दनाक मौत, CCTV में कैद वारदात",
+    "description": "गांधीनगर ब्लाइंड स्कूल में बड़ा हादसा, रिवर्स लेते टेम्पो की चपेट में आया छात्र",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-06T13:31:44+00:00",
+    "image_url": "https://c.ndtvimg.com/2026-12/o6n5h8it8_gandhinagar-news_625x300_06_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "source_name": "NDTV.IN"
   },
   {
     "link": "https://www.tv9hindi.com/education/du-sol-expand-study-options-with-multimedia-in-ug-and-ma-english-in-pg-3985050.html",
@@ -124,6 +202,17 @@
     "source_name": "AAJTAK.IN"
   },
   {
+    "link": "https://ndtv.in/business-news/education-inflation-20-lakh-course-1-crore-in-18-years-sip-ssy-12425632#publisher=newsstand",
+    "title": "SIP Vs SSY: 20 लाख की कॉलेज फीस 18 साल में पहुंच जाएगी 1.11 करोड़, बच्चे की पढ़ाई के लिए किस ऑप्शन में लगाएं पैसा",
+    "description": "आज 20 लाख वाली डिग्री, 18 साल बाद 1.11 करोड़ की!",
+    "categories": [
+      "Business"
+    ],
+    "pub_date": "2026-12-06T13:29:00+00:00",
+    "image_url": "https://c.ndtvimg.com/2026-12/gehk6h2lu_child-education_625x300_06_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+    "source_name": "NDTV.IN"
+  },
+  {
     "link": "https://www.patrika.com/entertainment-news/major-bollywood-and-entertainment-controversies-of-2026-kriti-sanon-kareena-kapoor-daler-mehndi-21144559",
     "title": "किसी ने धार्मिक भावनाएं आहत कीं तो किसी ने की अश्लीलता की हदें पार , 2026 में दलेर मेहंदी से भुवन बाम तक इन सितारों पर उठे सवाल",
     "description": "Bollywood Controversies: साल 2026 एंटरटेनमेंट इंडस्ट्री के लिए कई बड़े विवादों और चर्चाओं से भरा रहा। इस साल शुरू हुए विवादों का सिलसिला अब तक थमने का नाम नहीं ले रहा है। कहीं किसी विज्ञापन या फिर पेंडेंट ने धार्मिक और सांस्कृतिक भावनाओं को लेकर बहस छेड़ी, तो कहीं लाइव शो के दौरान की गई कमेंट्स और स्टेज पर हुई नोक-झोंक ने सितारों को आलोचना के घेरे में खड़ा कर दिया। तो आइए जानते हैं इस साल किन फेमस सितारों से जुड़े विवाद सबसे ज्यादा विवाद और चर्चा में रहा।",
@@ -135,6 +224,17 @@
     "pub_date": "2026-12-06T13:24:58+00:00",
     "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/controversy-2026.webp",
     "source_name": "PATRIKA.COM"
+  },
+  {
+    "link": "https://ndtv.in/bollywood/panchayat-vikas-aka-actor-chandan-roy-bihar-home-video-12425624#publisher=newsstand",
+    "title": "'पंचायत' के विकास का असली घर देखा है? बिहार के इस शहर से हैं चंदन रॉय, देखें वीडियो",
+    "description": "पंचायत 5 एक्टर चंदन रॉय का बिहार वाला घर, जहां से निकलकर तय किया ग्लैमर इंडस्ट्री तक का सफर",
+    "categories": [
+      "Entertainment"
+    ],
+    "pub_date": "2026-12-06T13:24:48+00:00",
+    "image_url": "https://c.ndtvimg.com/2026-12/0amti8tlr_chandan-roy_625x300_06_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "source_name": "NDTV.IN"
   },
   {
     "link": "https://www.tv9hindi.com/business/oyo-parent-company-prism-preparing-to-enter-the-stock-market-3984987.html",
@@ -183,6 +283,17 @@
     "source_name": "LIVEHINDUSTAN.COM"
   },
   {
+    "link": "https://ndtv.in/jobs/ips-komal-mavi-upsc-interview-tips-how-to-score-216-marks-12425557#publisher=newsstand",
+    "title": "UPSC Interview Tips: पहली बार में 165, अगली बार 216 नंबर! IPS कोमल मावी से सीखें इंटरव्यू क्रैक करने टिप्स",
+    "description": "मेन्स की तरह ही इंटरव्यू में भी अपनी बात को साबित करने के लिए ठोस तथ्यों (Facts) का सहारा लें.",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-06T13:18:15+00:00",
+    "image_url": "https://c.ndtvimg.com/2026-12/er72sx3v6_edu_625x300_06_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+    "source_name": "NDTV.IN"
+  },
+  {
     "link": "https://www.patrika.com/cricket-news/andhra-pradesh-set-a-151-run-target-for-baroda-in-the-final-of-smat-2026-21144533",
     "title": "SMAT 2026 के Final में आंध्र प्रदेश ने बड़ौदा के सामने रखा 151 रन का लक्ष्य, रिकी भुई ने 200 के स्‍ट्राइक रेट से कूटे रन",
     "description": "SMAT 2026 Final Highlights: सैयद मुश्‍ताक अली ट्रॉफी 2026 का फाइनल मुकाबला रविवार 6 दिसंबर को बड़ौदा और आंध्र प्रदेश के बीच नागपुर में खेला जा रहा है। इस मुकाबले टॉस हारकर पहले बल्‍लेबाजी करने उतरी आंध्र की टीम ने निर्धारित 20 ओवर में 10 विकेट के नुकसान पर 150 रन स्‍कोर बोर्ड पर लगाते हुए बड़ौदा के सामने 151 रन का लक्ष्‍य रखा है। आंध्र की ओर से कप्‍तान रिकी भुई ने सबसे ज्‍यादा 22 गेंदों पर 8 चौकों की मदद से करीब 200 के स्‍ट्राइक रेट से 42 रन की पारी खेली है। वहीं, बड़ौदा की ओर से सफवान पटेल ने तीन और रसिख सलाम दार ने 2 विकेट अपने नाम दर्ज किए हैं।",
@@ -218,6 +329,17 @@
     "pub_date": "2026-12-06T13:17:17+00:00",
     "image_url": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/06/1796563033236/sizes/ladakh-election-result-35d16b-hero.webp",
     "source_name": "PRABHATKHABAR.COM"
+  },
+  {
+    "link": "https://ndtv.in/bollywood/mohammad-rafi-57-year-old-song-carries-blessing-of-parenthood-asha-bhosle-bring-tears-to-your-eyes-12425586#publisher=newsstand",
+    "title": "मोहम्मद रफी का 57 साल पुराना ये गाना आज भी देता है संतान सुख का आशीर्वाद, सुनकर भर आएंगी आंखें",
+    "description": "मोहम्मद रफी और आशा भोसले का 57 साल पुराना गाना",
+    "categories": [
+      "Entertainment"
+    ],
+    "pub_date": "2026-12-06T13:13:08+00:00",
+    "image_url": "https://c.ndtvimg.com/2026-12/wuhiwdpam_rafi_625x300_06_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "source_name": "NDTV.IN"
   },
   {
     "link": "https://www.tv9hindi.com/entertainment/bollywood-news/diljit-dosanjh-support-sunidhi-chuahan-concert-songs-restriction-3985116.html",
@@ -2190,137 +2312,5 @@
     "pub_date": "2026-12-06T10:00:56+00:00",
     "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/06/940f63d1226025c9225004f10120a8c517965508857731241_original.png",
     "source_name": "ABPLIVE.COM"
-  },
-  {
-    "link": "https://www.prabhatkhabar.com/world/balochistan-mine-attack-pakistan-asim-munir-shehbaz-sharif-india",
-    "title": "बलूचिस्तान हमले से PAK में बगावती सुर, शहबाज-मुनीर को अपनों की चुनौती- दम है तो करो भारत पर स्ट्राइक",
-    "description": "बलूचिस्तान के रेको दिक माइनिंग साइट पर हमले के बाद पाकिस्तान में भारत के खिलाफ आरोपों पर बहस तेज हो गई है. पाकिस्तानी पत्रकारों और सोशल मीडिया यूजर्स ने असीम मुनीर और शहबाज शरीफ से सवाल करते हुए भारत पर कार्रवाई की चुनौती दी है.\nThe post बलूचिस्तान हमले से PAK में बगावती सुर, शहबाज-मुनीर को अपनों की चुनौती- दम है तो करो भारत पर स्ट्राइक appeared first on Prabhat Khabar.",
-    "categories": [
-      "Breaking News",
-      "National",
-      "Political",
-      "World"
-    ],
-    "pub_date": "2026-12-06T10:00:47+00:00",
-    "image_url": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/06/1796551022134/sizes/balochistan-reko-diq-baloch-rebel-attack-reaction-pakistan-a-131602-hero.webp",
-    "source_name": "PRABHATKHABAR.COM"
-  },
-  {
-    "link": "https://www.tv9hindi.com/videos/devkinandan-thakur-remarks-on-kashi-and-mathura-spark-controversy-3984952.html",
-    "title": "काशी-मथुरा पर बयान से गरमाया माहौल, देवकीनंदन ठाकुर का बयान वायरल",
-    "description": "देवकीनंदन ठाकुर के काशी-मथुरा पर बयान से विवाद बढ़ा. संतों और मुस्लिम धर्मगुरुओं ने प्रतिक्रिया दी. मथुरा में कार सेवा की अपील के बीच पुलिस अलर्ट है. दोनों मामले अदालतों में लंबित हैं.",
-    "categories": [
-      "Breaking News",
-      "National"
-    ],
-    "pub_date": "2026-12-06T09:58:16+00:00",
-    "image_url": null,
-    "source_name": "TV9HINDI.COM"
-  },
-  {
-    "link": "https://hindi.oneindia.com/news/india/ladakh-hill-council-election-results-2026-congres-win-jamyang-tsering-namgyal-1698797.html",
-    "title": "लद्दाख में BJP को बड़ा झटका! पहली हिल काउंसिल चुनाव में कांग्रेस की बंपर जीत, पूर्व सांसद जामयांग भी हारे",
-    "description": "Ladakh Hill Council Election Results: केंद्र शासित प्रदेश (UT) बनने के बाद लद्दाख में हुए पहले स्वायत्त पहाड़ी विकास परिषद (LAHDC) चुनावों में भारतीय जनता पार्टी (BJP) को बड़ा झटका लगा है। आठ जिलों की आठ हिल काउंसिल की 100 सीटों",
-    "categories": [
-      "Breaking News",
-      "National"
-    ],
-    "pub_date": "2026-12-06T09:54:19+00:00",
-    "image_url": "https://hindi.oneindia.com/img/2026/12/ladakhhillcouncilelectionresults-85231796550730.jpg",
-    "source_name": "HINDI.ONEINDIA.COM"
-  },
-  {
-    "link": "https://www.aajtak.in/india/maharashtra/story/nagpur-mva-meeting-ncp-sp-leaders-skip-delimitation-bill-sharad-pawar-ntc-amkr-rpti-2715611-2026-12-06?utm_source=rssfeed",
-    "title": "MVA की बैठक में नहीं पहुंचा शरद पवार गुट कोई भी नेता... गठबंधन में दरार?",
-    "description": "नागपुर में कांग्रेस और शिवसेना (यूबीटी) नेताओं की ओर से बुलाई गई एमवीए की बैठक में शरद पवार की पार्टी एनसीपी की कोई मौजूदगी नहीं दिखी. इस गैरहाजिरी ने विपक्षी गठबंधन के भीतर बढ़ते मतभेदों को साफ तौर पर उजागर कर दिया है.",
-    "categories": [
-      "Breaking News",
-      "National"
-    ],
-    "pub_date": "2026-12-06T09:53:18+00:00",
-    "image_url": null,
-    "source_name": "AAJTAK.IN"
-  },
-  {
-    "link": "https://hindi.webdunia.com/bollywood-gossip/saif-ali-khan-shirtless-towel-video-flaunts-six-pack-abs-kareena-kapoor-funny-bradley-cooper-comment-126120600024_1.html",
-    "title": "56 साल के सैफ अली खान ने टॉवल में फ्लॉन्ट किए एब्स, करीना कपूर के कमेंट ने खींचा सबका ध्यान",
-    "description": "बॉलीवुड एक्टर सैफ अली खान ने जब से अक्टूबर में इंस्टाग्राम पर कदम रखा है, तब से वे सोशल मीडिया पर खासे सक्रिय नजर आ रहे हैं। कभी वे अपनी निजी जिंदगी की झलकियां साझा करते हैं, तो कभी पुरानी यादों से जुड़ी तस्वीरें पोस्ट कर प्रशंसकों को नॉस्टैल्जिक कर ...",
-    "categories": [
-      "Breaking News",
-      "Entertainment"
-    ],
-    "pub_date": "2026-12-06T09:53:00+00:00",
-    "image_url": "https://nonprod-media.webdunia.com/public_html/_media/hi/img/article/2026-12/06/thumb/1_1/1796550856-9003.jpg",
-    "source_name": "HINDI.WEBDUNIA.COM"
-  },
-  {
-    "link": "https://www.tv9hindi.com/sports/cricket-news/team-india-t20-squad-abhishek-sharma-should-be-dropped-not-abhishek-sharma-says-aakash-chopra-3984936.html",
-    "title": "सैमसन को हटाना गलत, अभिषेक होने चाहिए थे ड्रॉप… टीम इंडिया के सेलेक्शन पर किसने उठाया सवाल",
-    "description": "श्रीलंका के खिलाफ टी20 सीरीज के लिए चुने गए स्क्वॉड से संजू सैमसन को ड्रॉप कर दिया गया और उनकी जगह प्रभसिमरन सिंह को जगह दी गई है. हालांकि, ओपनिंग में वैभव का खेलना तय है.",
-    "categories": [
-      "Breaking News",
-      "Sports"
-    ],
-    "pub_date": "2026-12-06T09:52:47+00:00",
-    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/sanju-samson-and-abhishek-sharma-pti.jpg",
-    "source_name": "TV9HINDI.COM"
-  },
-  {
-    "link": "https://www.aajtak.in/travel/story/dal-lake-floating-market-kashmir-floating-vegetable-market-srinagar-dal-jheel-ka-tairta-bazar-winter-destination-tmovx-dskc-2711695-2026-12-06?utm_source=rssfeed",
-    "title": "जमीन पर नहीं, पानी में सजती हैं दुकानें, खास है डल झील का यह बाजार",
-    "description": "Floating Market on Dal Lake: कश्मीर की डल झील अपनी खूबसूरती के साथ-साथ अनोखे फ्लोटिंग मार्केट के लिए भी मशहूर है. यहां सुबह-सुबह नावों में ताजी सब्जियों की खरीद-बिक्री होती है, जिसे देखने के लिए बड़ी संख्या में पर्यटक पहुंचते हैं.",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-06T09:50:40+00:00",
-    "image_url": null,
-    "source_name": "AAJTAK.IN"
-  },
-  {
-    "link": "https://www.tv9hindi.com/trending/man-and-orchestra-performer-fall-off-mahindra-thar-while-dancing-at-mp-wedding-two-injured-3984932.html",
-    "title": "भाई की शादी में जोश दिखाना पड़ा महंगा, अचानक बिगड़ा बैलेंस और जमीन पर आ गिरे लड़का-लड़की",
-    "description": "एक शादी समारोह के दौरान Thar की छत पर डांस करना दो लोगों को भारी पड़ गया. बैलेंस बिगड़ने से युवक और ऑर्केस्ट्रा में काम करने वाली महिला नीचे गिर गए. जिसका वीडियो लोगों के बीच तेजी से वायरल हो रहा है.",
-    "categories": [
-      "Breaking News",
-      "Entertainment"
-    ],
-    "pub_date": "2026-12-06T09:50:35+00:00",
-    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/thar-dance-video.jpg",
-    "source_name": "TV9HINDI.COM"
-  },
-  {
-    "link": "https://www.patrika.com/entertainment-news/bomb-threat-email-ahead-of-diljit-dosanjh-kolkata-concert-targets-cm-residence-kmc-21143799",
-    "title": "दिलजीत दोसांझ के कोलकाता शो पर मंडराया खतरा! CM आवास से KMC मुख्यालय तक बम से उड़ाने की धमकी, BJP नेता ने कही ये बात",
-    "description": "Dilip Ghosh On Diljit Dosanjh Concert Threat: पंजाबी सिंगर दिलजीत दोसांझ के अपकमिंग कोलकाता कॉन्सर्ट से पहले शहर में सुरक्षा को लेकर गंभीर चिंता पैदा हो गई है। कोलकाता नगर निगम को एक धमकी भरा ईमेल मिला है, जिसमें चेतावनी दी गई है कि यदि 19 दिसंबर को होने वाले दिलजीत के शो को अनुमति दी गई, तो शहर में बम धमाके किए जाएंगे। इस धमकी में पश्चिम बंगाल की CM के आवास और नगर निगम मुख्यालय को भी निशाना बनाने की बात कही गई है।",
-    "categories": [
-      "Entertainment",
-      "Technology"
-    ],
-    "pub_date": "2026-12-06T09:50:22+00:00",
-    "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Diljit-Dosanjh-7.webp",
-    "source_name": "PATRIKA.COM"
-  },
-  {
-    "link": "https://www.abplive.com/education/uppsc-pcs-pre-2026-first-shift-exam-concludes-peacefully-across-75-districts-in-uttar-pradesh-3223850",
-    "title": "PCS Pre 2026 की पहली पाली संपन्न, पिछली बार से 60 हजार ज्यादा ने दी परीक्षा",
-    "description": "PCS Pre 2026 की पहली पाली संपन्न, पिछली बार से 60 हजार ज्यादा ने दी परीक्षा",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-06T09:50:14+00:00",
-    "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/06/c10d5100f92a47521d9a5cbd0d08f18817965466178171474_original.jpg",
-    "source_name": "ABPLIVE.COM"
-  },
-  {
-    "link": "https://www.aajtak.in/trending/story/bihar-worker-uae-wins-car-1350-dirhams-monthly-family-support-tstf-dskc-2715593-2026-12-06?utm_source=rssfeed",
-    "title": "दुबई में करता था मजदूरी, अचानक बदली किस्मत, जीत ली 20 लाख की कार",
-    "description": "बिहार के एक मजदूर की किस्मत उस वक्त चमक गई, जब यूएई में 1,350 दिरहम महीने की कमाई के बीच उन्होंने लकी ड्रॉ में एक नई कार जीत ली. परिवार की आर्थिक स्थिति को देखते हुए वह इस कार को बेचकर मिलने वाली रकम अपने घरवालों की मदद में लगाना चाहते हैं.",
-    "categories": [
-      "Breaking News",
-      "Entertainment"
-    ],
-    "pub_date": "2026-12-06T09:49:52+00:00",
-    "image_url": null,
-    "source_name": "AAJTAK.IN"
   }
 ]
