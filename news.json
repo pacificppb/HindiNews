@@ -40,7 +40,18 @@
       "Breaking News",
       "National"
     ],
-    "pub_date": "2026-12-08T20:00:13+00:00",
+    "pub_date": "2026-12-08T20:30:19+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
+    "link": "https://www.amarujala.com/india-news/maharashtra-news-updates-cm-fadnavis-warning-over-debris-2026-12-09",
+    "title": "महाराष्ट्र अपडेट्स: निर्माण कार्यों के मलबे को लेकर सरकार सख्त, सीएम ने दी काम रोकने की चेतावनी",
+    "description": "महाराष्ट्र अपडेट्स: निर्माण कार्यों के मलबे को लेकर सरकार सख्त, सीएम ने दी काम रोकने की चेतावनी",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-08T20:27:25+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
   },
@@ -973,7 +984,6 @@
     "title": "जिहाद छेड़ने की कोशिश क्या दुनिया भर में नाकाम हुई या उसका तरीक़ा बदल रहा है",
     "description": "अल-क़ायदा से जुड़े कुछ संगठन अब दुनिया भर में लड़ाई की बात करने के बजाय अपने ही देशों में सत्ता हासिल करने पर ज़ोर दे रहे हैं.",
     "categories": [
-      "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-08T15:35:13+00:00",
@@ -2265,16 +2275,5 @@
     "pub_date": "2026-12-08T13:06:03+00:00",
     "image_url": null,
     "source_name": "AAJTAK.IN"
-  },
-  {
-    "link": "https://www.tv9hindi.com/business/rupee-rises-18-paise-to-92-54-against-us-dollar-due-to-crude-oil-price-fall-3987196.html",
-    "title": "कच्चे तेल की कीमतों का कमाल, करेंसी मार्केट में रुपए ने मचाया धमाल",
-    "description": "मंगलवार को अमेरिकी डॉलर के मुकाबले रुपया 18 पैसे मजबूत होकर 92.54 पर बंद हुआ. इसमें विदेशी बाजारों में डॉलर के स्थिर रहने और कच्चे तेल की कीमतों के 90 डॉलर प्रति बैरल के आसपास रहने से मदद मिली.",
-    "categories": [
-      "Business"
-    ],
-    "pub_date": "2026-12-08T13:03:55+00:00",
-    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/11/rupee-strong-against-dollar.jpg",
-    "source_name": "TV9HINDI.COM"
   }
 ]
