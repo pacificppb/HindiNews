@@ -1,16 +1,5 @@
 [
   {
-    "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-10",
-    "title": "पढ़ें 10 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
-    "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-10T07:00:14+00:00",
-    "image_url": null,
-    "source_name": "AMARUJALA.COM"
-  },
-  {
     "link": "https://www.amarujala.com/india-news/nipah-five-dead-in-telangana-cm-reddy-orders-strict-containment-measures-jagtial-and-karimnagar-2026-12-10",
     "title": "तेलंगाना में निपाह वायरस से पांच की मौत: जगतियाल-करीमनगर में प्रकोप; एक संक्रमित का इलाज जारी, 398 क्वारंटीन",
     "description": "Nipah: Five dead in Telangana, CM Reddy orders strict containment measures; Jagtial and Karimnagar - तेलंगाना में निपाह वायरस से पांच की मौत: जगतियाल-करीमनगर में प्रकोप; एक संक्रमित का इलाज जारी, 398 क्वारंटीन",
@@ -31,6 +20,18 @@
     "pub_date": "2026-12-09T19:30:42+00:00",
     "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/10/kevin-warsh.jpg",
     "source_name": "TV9HINDI.COM"
+  },
+  {
+    "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-10",
+    "title": "पढ़ें 10 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
+    "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
+    "categories": [
+      "Breaking News",
+      "National"
+    ],
+    "pub_date": "2026-12-09T19:30:41+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
   },
   {
     "link": "https://www.livehindustan.com/national/thalapathy-vijay-in-tamil-nadu-efforts-to-capture-a-man-eating-tiger-continue-dmk-asks-is-this-for-black-magic-201796843769227.html",
