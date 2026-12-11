@@ -1,5 +1,16 @@
 [
   {
+    "link": "https://www.amarujala.com/india-news/dri-cracks-down-on-airport-insider-syndicates-seizes-over-24-kg-of-smuggled-gold-across-mumbai-chennai-delhi-2026-12-12",
+    "title": "डीआरआई: तीन शहरों में सोने की तस्करी के बड़े नेटवर्क का भंडाफोड़, 24 किलो से ज्यादा सोना जब्त; 26 गिरफ्तार",
+    "description": "DRI cracks down on airport insider syndicates, seizes over 24 kg of smuggled gold across Mumbai, Chennai-Delhi - डीआरआई: तीन शहरों में सोने की तस्करी के बड़े नेटवर्क का भंडाफोड़, 24 किलो से ज्यादा सोना जब्त; 26 गिरफ्तार",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-11T23:19:33+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
     "link": "https://www.tv9hindi.com/world/pm-modi-halts-motorcade-in-toronto-canadian-security-personnel-medical-emergency-3990389.html",
     "title": "टोरंटो पहुंचते ही PM मोदी ने दिखाई दरियादिली, बीमार सुरक्षाकर्मी के लिए रोका काफिला, मदद पहुंचने के बाद रवाना",
     "description": "टोरंटो में कनाडा के एक अधिकारी की तबीयत बिगड़ने पर पीएम मोदी ने सुरक्षा प्रोटोकॉल के बीच काफिला रुकवाया. अधिकारी को अस्पताल पहुंचाने के बाद ही काफिले को आगे बढ़ने दिया.",
@@ -25,9 +36,10 @@
   },
   {
     "link": "https://www.aajtak.in/world/story/us-milwaukee-islamic-centre-shooting-multiple-victims-reported-ntc-aktw-dskc-2719905-2026-12-12?utm_source=rssfeed",
-    "title": "US के इस्लामिक सेंटर में अंधाधुंध फायरिंग, कई लोगों के घायल होने की आशंका",
+    "title": "US में मस्जिद पर हमला, हमलावर ने किया LIVE स्ट्रीम किया अटैक, 2 की मौत",
     "description": "अमेरिका के मिल्वॉकी शहर में शुक्रवार को इस्लामिक सेंटर में गोलीबारी हुई. मेयर के प्रवक्ता ने कई लोगों के घायल होने की आशंका जताई है. स्थानीय मीडिया रिपोर्ट्स में संदिग्ध हमलावर की मौत की बात कही गई है, हालांकि अधिकारियों ने इसकी आधिकारिक पुष्टि नहीं की है.",
     "categories": [
+      "Breaking News",
       "World"
     ],
     "pub_date": "2026-12-11T22:54:42+00:00",
@@ -627,7 +639,6 @@
     "title": "कितने बजे शुरू होगा भारत-श्रीलंका का पहला वनडे? नोट कर लें टाइमिंग",
     "description": "कितने बजे शुरू होगा भारत-श्रीलंका का पहला वनडे? नोट कर लें टाइमिंग",
     "categories": [
-      "Breaking News",
       "Sports"
     ],
     "pub_date": "2026-12-11T17:32:22+00:00",
@@ -744,7 +755,6 @@
     "title": "'गद्दारों की लिस्ट में यूसुफ पठान का होना चाहिए पहला नाम', महुआ मोइत्रा ने खूब सुनाया",
     "description": "महुआ मोइत्रा ने अपने बयान में यूसुफ पठान को लेकर नाराजगी जाहिर करते हुए कहा, ‘हम गुजरात से उठाकर एक रिटायर क्रिकेटर को लेकर आए थे। रिटायर क्रिकेटर के आगे कुत्ता भी नहीं भौंकता है। आप इसे मेरी बदतमीजी मत समझना।’",
     "categories": [
-      "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-11T17:19:14+00:00",
@@ -2262,16 +2272,5 @@
     "pub_date": "2026-12-11T14:23:12+00:00",
     "image_url": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/11/1796998654642/sizes/meteor-shower-2026-e826ee-hero.webp",
     "source_name": "PRABHATKHABAR.COM"
-  },
-  {
-    "link": "https://www.tv9hindi.com/state/uttar-pradesh/kanpur-advocate-akhilesh-dubey-acquitted-in-2-5-crore-extortion-case-seven-witnesses-turn-hostile-3990212.html",
-    "title": "ढाई करोड़ की रंगदारी का आरोप साबित नहीं कर सकी कानपुर पुलिस, अधिवक्ता अखिलेश दुबे बरी",
-    "description": "कानपुर में होटल कारोबारी से ढाई करोड़ रुपए की रंगदारी मांगने के मामले में अधिवक्ता अखिलेश दुबे को बड़ी राहत मिली है. जिला जज अनमोल पाल की अदालत ने उन्हें दोषमुक्त कर दिया है.",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-11T14:21:40+00:00",
-    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/kanpur-news-4.jpg",
-    "source_name": "TV9HINDI.COM"
   }
 ]
