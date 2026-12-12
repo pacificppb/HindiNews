@@ -1,5 +1,39 @@
 [
   {
+    "link": "https://www.bbc.com/hindi/articles/cqx2x32y7jzno?at_medium=RSS&at_campaign=rss",
+    "title": "राहुल गांधी की मथुरा रैली, 'लड़ाई बीजेपी और कांग्रेस के बीच', ये कहने के क्या मायने हैं",
+    "description": "कांग्रेस और सपा ने यूपी में विधानसभा चुनाव को गठबंधन में लड़ने का एलान किया है, लेकिन राहुल गांधी ने अपने भाषण में ज़ोर देकर जनता से कहा कि बीजेपी के ख़िलाफ़ अकेले कांग्रेस ही टिक सकती है.",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-12T01:43:38+00:00",
+    "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3105/live/aa2984b0-f581-11f1-9aeb-93c1e64a38f2.jpg",
+    "source_name": "BBC.COM"
+  },
+  {
+    "link": "https://www.tv9hindi.com/business/gold-price-fall-35-percent-gold-loan-companies-speed-up-recovery-slow-disbursals-3990414.html",
+    "title": "गोल्ड लोन लेने वालों की बढ़ सकती है मुश्किल, गिरवी रखे गहनों की नीलामी की तैयारी",
+    "description": "सोने की कीमतों में गिरावट ने गोल्ड लोन कंपनियों की चिंता बढ़ा दी है. गिरवी रखे गहनों की कीमत घटने से कंपनियां ग्राहकों से एक्स्ट्रा सोना गिरवी रखने या कर्ज का कुछ हिस्सा चुकाने को कह रही हैं.",
+    "categories": [
+      "Breaking News",
+      "Business"
+    ],
+    "pub_date": "2026-12-12T01:37:56+00:00",
+    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/gold-loan-2.jpg",
+    "source_name": "TV9HINDI.COM"
+  },
+  {
+    "link": "https://www.amarujala.com/photo-gallery/india-news/top-headline-today-important-and-big-news-stories-of-12-december-2026-updates-on-amar-ujala-news-in-hindi-2026-12-12",
+    "title": "सुर्खियां: कनाडा में प्रवासी भारतीय से पीएम ने किया संवाद; दिल्ली की हवा फिर खराब; गोलीबारी से यूएस में हड़कंप",
+    "description": "सुर्खियां: कनाडा में प्रवासी भारतीय से पीएम ने किया संवाद; दिल्ली की हवा फिर खराब; गोलीबारी से यूएस में हड़कंप",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-12T01:37:00+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
     "link": "https://www.tv9hindi.com/state/delhi-ncr/aaj-ka-mausam-december-12-2026-weather-update-delhi-ncr-rain-snowfall-up-bihar-gujarat-ner-south-himachal-punjab-haryana-3990398.html",
     "title": "बारिश की फुहारों से भीगी दिल्ली, लुढ़का पारा… हिमाचल-उत्तराखंड में बर्फबारी, जानें यूपी-बिहार समेत 24 राज्यों का हाल",
     "description": "Aaj Ka Mausam: दिल्ली-NCR में बारिश और तेज हवाओं से लुढ़का पारा. पहाड़ों पर बर्फबारी, उत्तर-पूर्व-मध्य भारत में कोहरे-बारिश का अलर्ट और देश के प्रमुख शहरों में हवा का हाल.",
@@ -20,17 +54,6 @@
     "pub_date": "2026-12-12T01:30:26+00:00",
     "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/i-indian-oil-apprenticeship.jpg",
     "source_name": "TV9HINDI.COM"
-  },
-  {
-    "link": "https://www.amarujala.com/photo-gallery/india-news/top-headline-today-important-and-big-news-stories-of-12-december-2026-updates-on-amar-ujala-news-in-hindi-2026-12-12",
-    "title": "सुर्खियां: कनाडा में प्रवासी भारतीय से पीएम ने किया संवाद; दिल्ली की हवा फिर खराब; गोलीबारी से यूएस में हड़कंप",
-    "description": "सुर्खियां: कनाडा में प्रवासी भारतीय से पीएम ने किया संवाद; दिल्ली की हवा फिर खराब; गोलीबारी से यूएस में हड़कंप",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-12T01:30:15+00:00",
-    "image_url": null,
-    "source_name": "AMARUJALA.COM"
   },
   {
     "link": "https://www.tv9hindi.com/business/india-uk-tariff-dispute-royal-stag-whisky-outsells-every-scotch-brand-amid-trade-row-3990372.html",
@@ -67,7 +90,7 @@
   },
   {
     "link": "https://www.aajtak.in/entertainment/bollywood-news/story/salman-khan-calls-and-apologised-to-shraddha-kapoor-eetha-matrubhoomi-release-clash-tmova-dskc-2719883-2026-12-12?utm_source=rssfeed",
-    "title": "सलमान की फिल्म से टकराई श्रद्धा की &#039;ईठा&#039;, भाईजान ने खुद फोन कर कहा- सॉरी!",
+    "title": "सलमान की फिल्म से टकराई &#039;ईठा&#039;, भाईजान ने खुद फोन कर कहा- सॉरी!",
     "description": "सलमान खान की 'मातृभूमि' और श्रद्धा कपूर की 'ईठा' 4 दिसंबर को रिलीज होने वाली थीं. रिलीज डेट टकराने की खबर मिलते ही सलमान ने श्रद्धा को फोन किया और माफी मांगी. जानिए एक्ट्रेस ने क्या जवाब दिया.",
     "categories": [
       "Entertainment"
@@ -136,9 +159,10 @@
   },
   {
     "link": "https://www.tv9hindi.com/world/pm-modi-mega-show-in-canada-addressing-40000-people-3990404.html",
-    "title": "12 साल में 50 करोड़ भारतीय गरीबी से निकले बाहर: टोरंटो में बोले PM",
+    "title": "LIVE: सिर्फ 12 साल में 50 करोड़ भारतीय गरीबी से निकले बाहर- टोरंटो में बोले PM मोदी",
     "description": "प्रधानमंत्री मोदी टोरंटो के रोजर्स स्टेडियम में भारतीय समुदाय की सभा को संबोधित कर रहे हैं. इसमें 40 हजार लोग मौजूद हैं.",
     "categories": [
+      "Breaking News",
       "World"
     ],
     "pub_date": "2026-12-12T01:05:45+00:00",
@@ -226,7 +250,7 @@
   },
   {
     "link": "https://www.indiatv.in/world/us/pm-modi-canada-visit-address-indian-diaspora-in-rogers-centre-toronto-2026-12-12-1259332",
-    "title": "LIVE: 'आपका उत्साह देखकर टोरंटो की सर्दी भी बेअसर', PM मोदी भारतीय समुदाय को कर रहे संबोधित",
+    "title": "LIVE: 'आज का भारत सपने देखता है और पूरे भी करता है', टोरंटो में PM मोदी का संबोधन",
     "description": "पीएम मोदी 4 देशों की यात्रा के दूसरे पड़ाव पर आज कनाडा पहुंचे हैं। उनकी कनाडा की यह पहली द्विपक्षीय यात्रा है, जो करीब 11 साल बाद हो रही है। यह यात्रा दोनों देशों के संबंधों में एक नई शुरुआत का प्रतीक है, जिनमें 2023 के मध्य में शुरू हुए कूटनीतिक विवाद के कारण काफी तनाव आ गया था।",
     "categories": [
       "Breaking News",
@@ -404,7 +428,7 @@
   },
   {
     "link": "https://www.aajtak.in/world/story/pm-modi-canada-visit-toronto-rogers-centre-indian-diaspora-event-ntc-aktw-rpti-2719909-2026-12-12?utm_source=rssfeed",
-    "title": "LIVE: &#039;खेत-खलिहान से खेल के मैदान तक, भारतीय समुदाय का बड़ा योगदान&#039;, टोरंटो में बोले PM मोदी",
+    "title": "LIVE: &#039;We dream, We deliver... भारतीयों की तरक्की से दुनिया भी हैरान&#039;, टोरंटो में बोले पीएम मोदी",
     "description": "प्रधानमंत्री नरेंद्र मोदी कनाडा के दो दिवसीय दौरे पर टोरंटो पहुंचे है. रोजर्स सेंटर में भारतीय समुदाय के हजारों लोग उनको सुनने के लिए पहुंचे है. पीएम मोदी ने भारत माता की जय के साथ अपने संबोधन की शुरुआत की. पीएम ने कहा कि आप लोगों की गर्मजोशी के आगे टोरंटो की सर्दी भी बेअसर हो गई है.",
     "categories": [
       "Breaking News",
@@ -596,14 +620,14 @@
   },
   {
     "link": "https://www.livehindustan.com/international/pm-modi-canada-visit-indian-community-rally-pm-mark-carney-bilateral-talk-201797031607592.html",
-    "title": "कनाडा में पीएम मोदी की मेगा रैली, भारतीय समुदाय से क्या बोले प्रधानमंत्री",
+    "title": "टोरंटो स्टेडिम में गूंजा मोदी-मोदी, प्रधानमंत्री ने बताया भारत के विकास का 'मंत्र'",
     "description": "2015 के बाद पहली बार यानी 11 साल बाद प्रधानमंत्री नरेंद्र मोदी कनाडा पहुंचे हैं। द्विपक्षीय साझेदारी को मजबूत करने के लिए उनकी मुलाकात पीएम मार्क कार्नी के साथ होगी। इसके अलावा वह भारतीय समुदाय को भी संबोधित करेंगे।",
     "categories": [
       "National",
       "World"
     ],
     "pub_date": "2026-12-11T23:36:48+00:00",
-    "image_url": "https://www.livehindustan.com/lh-img/smart/img/2026/12/11/1200x900/PM_Modi_1797031932997_IsLL_1797031933181_y2Ch_da2ea294-0f82-4790-86c5-02211e5c5f5a_DfBr.jpg",
+    "image_url": "https://www.livehindustan.com/lh-img/smart/img/2026/12/12/1200x900/Screenshot_2026-12-12_070648_1797039438704_dfTG_1797039442941_hkIE_e287950d-dbaa-47bf-8c38-2a117473ce0d_T63b.png",
     "source_name": "LIVEHINDUSTAN.COM"
   },
   {
@@ -690,6 +714,7 @@
     "title": "क्या पुलिस आरोपी को सरेआम घुमा और पीट सकती है? जानें कानून",
     "description": "किसी आरोपी पर महिला से छेड़छाड़ या बार-बार कानून तोड़ने का आरोप हो, तब भी पुलिस उसे सड़क पर पीट नहीं सकती और न ही अपमानित करने के लिए उसका जुलूस निकाल सकती है. भारतीय कानून पुलिस को कुछ परिस्थितियों में हथकड़ी लगाने की इजाजत देता है, लेकिन जरूरत से ज्यादा रोक-टोक की मनाही है. पढ़िए पूरी रिपोर्ट...",
     "categories": [
+      "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-11T22:02:34+00:00",
@@ -2236,28 +2261,5 @@
     "pub_date": "2026-12-11T15:36:58+00:00",
     "image_url": null,
     "source_name": "AAJTAK.IN"
-  },
-  {
-    "link": "https://www.aajtak.in/entertainment/bollywood-news/story/did-smriti-irani-took-a-dig-on-sara-ali-khan-chachi-remark-for-alia-bhatt-ibrahim-ali-khan-tmova-dskc-2719846-2026-12-11?utm_source=rssfeed",
-    "title": "&#039;किसकी चाची कौन&#039;, सारा-इब्राहिम को स्मृति ईरानी ने मारा ताना?",
-    "description": "सारा अली खान के ‘किसकी चाची कौन है’ वाले बयान के बाद स्मृति ईरानी की पोस्ट चर्चा में है. उन्होंने बड़े भाई-बहनों को छोटे भाई-बहनों का ख्याल रखने और उनसे हालचाल पूछने की खास सलाह दी.",
-    "categories": [
-      "Entertainment"
-    ],
-    "pub_date": "2026-12-11T15:36:03+00:00",
-    "image_url": null,
-    "source_name": "AAJTAK.IN"
-  },
-  {
-    "link": "https://www.tv9hindi.com/trending/200-year-old-taj-mahal-treasure-the-rare-marble-slab-preserved-by-a-british-family-3990220.html",
-    "title": "200 साल तक परिवार में छिपाकर रखा गया ताजमहल का यह अनमोल खजाना, अब नीलामी में हुई करोड़ों की बारिश",
-    "description": "ताजमहल के नीचे बने एक कमरे में मिला संगमरमर का दुर्लभ स्लैब पिछले 200 साल से एक ब्रिटिश परिवार के पास सेफ थी और अब इसकी नीलामी 1.2 करोड़ में हुई.",
-    "categories": [
-      "Breaking News",
-      "Entertainment"
-    ],
-    "pub_date": "2026-12-11T15:34:57+00:00",
-    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/tajmahal-treasure.jpg",
-    "source_name": "TV9HINDI.COM"
   }
 ]
