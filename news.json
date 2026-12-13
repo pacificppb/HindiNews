@@ -7,7 +7,30 @@
       "Breaking News",
       "National"
     ],
-    "pub_date": "2026-12-13T23:00:13+00:00",
+    "pub_date": "2026-12-13T23:30:31+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
+    "link": "https://www.tv9hindi.com/world/pm-modi-meets-german-chancellor-friedrich-merz-apple-tim-cook-miami-g20-3992061.html",
+    "title": "मियामी में PM मोदी की बैक-टू-बैक मीटिंग, जर्मन चांसलर से डिप्लोमेसी, तो Apple CEO से टेक पर की चर्चा",
+    "description": "अमेरिका के मियामी में आयोजित G20 शिखर सम्मेलन के इतर प्रधानमंत्री नरेंद्र मोदी ने रविवार को जर्मन चांसलर फ्रेडरिक मर्ज़ और एप्पल बोर्ड के कार्यकारी अध्यक्ष टिम कुक से मुलाकात की.",
+    "categories": [
+      "Breaking News",
+      "World"
+    ],
+    "pub_date": "2026-12-13T23:28:08+00:00",
+    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/pm-modi-meets-friedrich-merz-and-tim-cook.jpg",
+    "source_name": "TV9HINDI.COM"
+  },
+  {
+    "link": "https://www.amarujala.com/india-news/indigo-reports-technical-disruptions-amid-global-microsoft-outage-as-azure-storage-issues-hit-multiple-regions-2026-12-14",
+    "title": "माइक्रोसॉफ्ट की सेवाओं में फिर तकनीकी गड़बड़ी: इंडिगो की सेवाएं प्रभावित, यात्री परेशान; क्या बोलीं कंपनियां?",
+    "description": "IndiGo reports technical disruptions amid global Microsoft outage as Azure storage issues hit multiple regions - माइक्रोसॉफ्ट की सेवाओं में फिर तकनीकी गड़बड़ी: इंडिगो की सेवाएं प्रभावित, यात्री परेशान; क्या बोलीं कंपनियां?",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-13T23:26:18+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
   },
@@ -82,7 +105,6 @@
     "title": "आसनसोल हादसा: सीएम शुभेंदु ने रातभर रेस्क्यू के दिए निर्देश, खदान में 48 मजदूर फंसे; NDRF की चार टीमें जुटीं",
     "description": "CM Suvendu takes stock of rescue operation at Bengal coal mine, directs round-the-clock efforts - आसनसोल हादसा: सीएम शुभेंदु ने रातभर रेस्क्यू के दिए निर्देश, खदान में 48 मजदूर फंसे; NDRF की चार टीमें जुटीं",
     "categories": [
-      "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-13T20:16:13+00:00",
@@ -138,6 +160,7 @@
     "title": "LIVE: जर्मन चांसलर से बातचीत के बाद PM मोदी ने Apple CEO टिम कुक से की मुलाकात",
     "description": "PM मोदी कनाडा का दो दिन का दौरा खत्म कर अमेरिका के मियामी पहुंच गए हैं. वह 14 और 15 दिसंबर को मियामी में होने वाले 21वें G20 शिखर सम्मेलन में शामिल होंगे. कनाडा की विदेश मंत्री अनीता आनंद ने एयरपोर्ट पर उन्हें विदाई दी. अमेरिका में PM मोदी की राष्ट्रपति डोनाल्ड ट्रंप से मुलाकात भी होनी है.",
     "categories": [
+      "Breaking News",
       "World"
     ],
     "pub_date": "2026-12-13T19:04:27+00:00",
@@ -171,7 +194,6 @@
     "title": "धमाके के एक घंटे बाद भी नहीं पहु्ंची रेस्क्यू टीम... आसनसोल कोल माइंस ब्लास्ट के प्रत्यक्षदर्शी ने क्या बताया",
     "description": "आसनसोल के कोयला खदान में हुए धमाके के बाद रेस्क्यू ऑपरेशन लगातार जारी है.",
     "categories": [
-      "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-13T18:40:45+00:00",
@@ -337,7 +359,6 @@
     "title": "बंगाल की कोयला खदान में भीषण धमाका, एक की मौत; कई मजदूरों के फंसे होने की आशंका, रेस्क्यू ऑपरेशन जारी",
     "description": "बंगाल की कोयला खदान में धमाके के बाद कई मजदूर फंसे हैं, रेस्क्यू शुरू कर दिया गया है.",
     "categories": [
-      "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-13T17:55:17+00:00",
@@ -2246,28 +2267,5 @@
     "pub_date": "2026-12-13T13:47:43+00:00",
     "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/mitchell-marsh-retirement-pti.jpg",
     "source_name": "TV9HINDI.COM"
-  },
-  {
-    "link": "https://ndtv.in/india/jammu-kashmir-wedding-in-kashmiri-pandit-family-in-anantnag-after-35-years-muslim-welcome-barati-12458135#publisher=newsstand",
-    "title": "कश्मीरी पंडित की बेटी की शादी, कश्मीरी मुसलमानों ने खोले दिल के दरवाजे-अनंतनाग में ऐसा 35 साल बाद हुआ",
-    "description": "अनंतनाग के चिटरगुल गांव में 35 साल बाद कश्मीरी पंडित परिवार में शादी.",
-    "categories": [
-      "Breaking News",
-      "National"
-    ],
-    "pub_date": "2026-12-13T13:47:40+00:00",
-    "image_url": "https://c.ndtvimg.com/2026-12/gkm0iyluq_kashmiri-pandit-family-wedding_625x300_13_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-    "source_name": "NDTV.IN"
-  },
-  {
-    "link": "https://www.aajtak.in/religion/news/story/surya-nakshatra-parivartan-16-december-2026-four-lucky-zodiac-signs-tvisz-dskc-2720949-2026-12-13?utm_source=rssfeed",
-    "title": "सूर्य करेंगे साल का बड़ा नक्षत्र परिवर्तन, 4 राशियों की चमकेगी किस्मत!",
-    "description": "Surya Nakshatra Parivartan:16 दिसंबर 2026 को सूर्य मूल नक्षत्र में प्रवेश करेंगे. सूर्य के इस बड़े नक्षत्र परिवर्तन से कर्क, सिंह समेत 4 राशियों को करियर, धन और कारोबार में लाभ मिलने के योग बन रहे हैं.",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-13T13:46:02+00:00",
-    "image_url": null,
-    "source_name": "AAJTAK.IN"
   }
 ]
