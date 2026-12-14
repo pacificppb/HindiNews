@@ -1,16 +1,5 @@
 [
   {
-    "link": "https://www.amarujala.com/video/india-news/miami-g20-pm-modi-emphasizes-three-major-reforms-2026-12-15",
-    "title": "मियामी जी-20: पीएम मोदी का तीन बड़े सुधारों पर जोर",
-    "description": "मियामी जी-20: पीएम मोदी का तीन बड़े सुधारों पर जोर",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-14T20:06:45+00:00",
-    "image_url": null,
-    "source_name": "AMARUJALA.COM"
-  },
-  {
     "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-15",
     "title": "पढ़ें 15 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
     "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
@@ -18,7 +7,29 @@
       "Breaking News",
       "National"
     ],
-    "pub_date": "2026-12-14T20:00:13+00:00",
+    "pub_date": "2026-12-14T20:30:16+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
+    "link": "https://www.tv9hindi.com/world/pm-modi-donald-trump-bilateral-meeting-g20-miami-us-india-trade-deal-3993039.html",
+    "title": "थोड़ी देर में ट्रंप और PM मोदी की महामुलाकात, ‘भारत-अमेरिका ट्रेड डील’ के ऐलान के बाद टिकीं दुनिया की निगाहें",
+    "description": "G20 समिट के दौरान थोड़ी देर में पीएम नरेंद्र मोदी और राष्ट्रपति डोनाल्ड ट्रंप के बीच द्विपक्षीय वार्ता होगी. मुलाकात से ठीक पहले ट्रंप ने भारत के साथ ट्रेड डील करने का बड़ा ऐलान किया है.",
+    "categories": [
+      "World"
+    ],
+    "pub_date": "2026-12-14T20:28:45+00:00",
+    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/11/trump-and-modi.jpg",
+    "source_name": "TV9HINDI.COM"
+  },
+  {
+    "link": "https://www.amarujala.com/video/india-news/miami-g20-pm-modi-emphasizes-three-major-reforms-2026-12-15",
+    "title": "मियामी जी-20: पीएम मोदी का तीन बड़े सुधारों पर जोर",
+    "description": "मियामी जी-20: पीएम मोदी का तीन बड़े सुधारों पर जोर",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-14T20:06:45+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
   },
@@ -2276,16 +2287,5 @@
     "pub_date": "2026-12-14T13:48:44+00:00",
     "image_url": null,
     "source_name": "AAJTAK.IN"
-  },
-  {
-    "link": "https://www.tv9hindi.com/business/hinduja-family-dispute-5-million-dollar-lawsuit-vinu-hinduja-property-feud-3992808.html",
-    "title": "फिर अदालत पहुंची हिंदुजा परिवार की लड़ाई, जानिए क्या है 45 करोड़ रुपए का मामला",
-    "description": "हिंदुजा परिवार में संपत्ति और कारोबार के बंटवारे को लेकर विवाद एक बार फिर बढ़ता दिख रहा है. परिवार की कंपनी संगम ने विनू हिंदुजा से 50 लाख डॉलर का कर्ज वापस मांगने के लिए मुकदमा किया है.",
-    "categories": [
-      "Business"
-    ],
-    "pub_date": "2026-12-14T13:45:55+00:00",
-    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/hinduja-family-dispute.jpg",
-    "source_name": "TV9HINDI.COM"
   }
 ]
