@@ -18,7 +18,18 @@
       "Breaking News",
       "National"
     ],
-    "pub_date": "2026-12-16T20:30:26+00:00",
+    "pub_date": "2026-12-16T21:00:14+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
+    "link": "https://www.amarujala.com/india-news/gorkhaland-movement-bikram-adi-rai-withdraws-darjeeling-shutdown-protest-to-continue-2026-12-17",
+    "title": "गोरखालैंड की मांग पर दार्जिलिंग बंद वापस: हाईकोर्ट के दखल के बाद केंद्र के सामने रखी ये शर्त; अब क्या होगा?",
+    "description": "गोरखालैंड की मांग पर दार्जिलिंग बंद वापस: हाईकोर्ट के दखल के बाद केंद्र के सामने रखी ये शर्त; अब क्या होगा?----Gorkhaland Movement: Bikram Adi Rai Withdraws Darjeeling Shutdown, Protest to Continue",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-16T20:52:03+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
   },
@@ -405,7 +416,6 @@
     "title": "राजस्थान के पहाड़ों में उगती है ‘लाल मूली’, कीमत 100 रुपए किलो; रंग देखकर रह जाएंगे हैरान!",
     "description": "राजस्थान के हिल स्टेशन माउंट आबू में उगने वाली लाल मूली इन दिनों चर्चा में है. अपने अनोखे लाल रंग, कुरकुरेपन और स्वाद के लिए पहचानी जाने वाली यह मूली स्थानीय बाजारों में 100 रुपए प्रति किलो बिक रही.",
     "categories": [
-      "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-16T17:22:45+00:00",
@@ -1608,7 +1618,6 @@
     "title": "मुंबई इंडियंस ने ऑक्शन में खरीदे 8 खिलाड़ी, IPL 2027 के लिए अब ऐसा है स्क्वॉड",
     "description": "मुंबई इंडियंस ने ऑक्शन में खरीदे 8 खिलाड़ी, IPL 2027 के लिए अब ऐसा है स्क्वॉड",
     "categories": [
-      "Breaking News",
       "Sports"
     ],
     "pub_date": "2026-12-16T15:01:47+00:00",
@@ -1620,7 +1629,6 @@
     "title": "'ईठा' ने बॉक्स ऑफिस पर किया धमाका, श्रद्धा कपूर की फिल्म ने 100 करोड़ क्लब में मारी एंट्री",
     "description": "'ईठा' ने बॉक्स ऑफिस पर किया धमाका, श्रद्धा कपूर की फिल्म ने 100 करोड़ क्लब में मारी एंट्री",
     "categories": [
-      "Breaking News",
       "Entertainment"
     ],
     "pub_date": "2026-12-16T15:00:46+00:00",
@@ -2304,18 +2312,5 @@
     "pub_date": "2026-12-16T13:59:06+00:00",
     "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/11/gold-and-silver-price-2.jpg",
     "source_name": "TV9HINDI.COM"
-  },
-  {
-    "link": "https://www.prabhatkhabar.com/sports/ipl-2027-mini-auction-bihar-jharkhand-players-sold-unsold-list-robin-minz",
-    "title": "IPL 2027 Mini Auction: रोबिन मिंज समेत बिहार-झारखंड ये खिलाड़ी रहे Unsold, देखें पूरी लिस्ट",
-    "description": "IPL 2027 Mini Auction: IPL 2027 मिनी ऑक्शन में बिहार-झारखंड के खिलाड़ियों का कैसा रहा प्रदर्शन? देखें कौन रहा अनसोल्ड और किसे मिली बड़ी रकम.\nThe post IPL 2027 Mini Auction: रोबिन मिंज समेत बिहार-झारखंड ये खिलाड़ी रहे Unsold, देखें पूरी लिस्ट appeared first on Prabhat Khabar.",
-    "categories": [
-      "Breaking News",
-      "National",
-      "Sports"
-    ],
-    "pub_date": "2026-12-16T13:57:53+00:00",
-    "image_url": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/16/1797429137966/sizes/bihar-jharkhand-ipl-2027-sold-unsold-players-f85ab0-hero.webp",
-    "source_name": "PRABHATKHABAR.COM"
   }
 ]
