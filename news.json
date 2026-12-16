@@ -1,5 +1,50 @@
 [
   {
+    "link": "https://www.aajtak.in/madhya-pradesh/story/chia-seeds-farming-anuppur-mp-farmers-income-lcln-dskc-2723489-2026-12-16?utm_source=rssfeed",
+    "title": "कम पानी में प्रति एकड़ 1.38 लाख की कमाई! 120 दिन में तैयार होती है फसल",
+    "description": "अनूपपुर में 40 एकड़ में चिया सीड की खेती हो रही है. कम पानी और लागत वाली इस फसल से किसानों को प्रति एकड़ 1.38 लाख रुपये तक की सकल आय की संभावना.",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-16T15:19:06+00:00",
+    "image_url": null,
+    "source_name": "AAJTAK.IN"
+  },
+  {
+    "link": "https://www.tv9hindi.com/india/zorawar-light-tank-air-lifted-to-leh-by-c17-globemaster-boosts-india-lac-defense-3995121.html",
+    "title": "LAC पर सेना की ताकत बढ़ाएगा जोरावर, C-17 ग्लोबमास्टर से लेह पहुंचा 25 टन का टैंक",
+    "description": "स्वदेशी लाइट टैंक 'जोरावर' को C-17 ग्लोबमास्टर से 10,628 फीट की ऊंचाई पर स्थित लेह पहुंचाया गया है. यह हाई एल्टीट्यूड इलाकों में सेना की ताकत और ऑपरेशनल तैयारी बढ़ाने की दिशा में अहम कदम है.",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-16T15:18:24+00:00",
+    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/zorawar-light-tank-deployed-to-leh-via-c-17.jpg",
+    "source_name": "TV9HINDI.COM"
+  },
+  {
+    "link": "https://www.aajtak.in/india/haryana/story/nuh-toll-collector-moin-khan-murder-wife-lover-shahid-arrested-rajasthan-lclcn-dskc-2723488-2026-12-16?utm_source=rssfeed",
+    "title": "टोल प्लाजा से किडनैप कर टोलकर्मी की हत्या, पत्नी के प्रेमी ने रची साजिश",
+    "description": "हरियाणा के नूंह में 23 वर्षीय टोलकर्मी मोइन खान की हत्या के मामले में पुलिस ने शाहिद नाम के आरोपी को गिरफ्तार किया है. पुलिस की शुरुआती जांच में सामने आया है कि आरोपी का मृतक की पत्नी से कथित प्रेम संबंध था. इसी के चलते हत्या की साजिश रची गई. मोइन को टोल प्लाजा से अगवा कर गोली मारी गई और शव राजस्थान के दौसा जिले में फेंक दिया गया.",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-16T15:17:00+00:00",
+    "image_url": null,
+    "source_name": "AAJTAK.IN"
+  },
+  {
+    "link": "https://www.livehindustan.com/national/india-and-european-union-sign-a-free-trade-agreement-mother-of-all-deals-pm-modi-201797433972368.html",
+    "title": "'मदर ऑफ ऑल डील डन', भारत और यूरोपीय संघ के बीच हुआ मुक्त व्यापार समझौता",
+    "description": "भारत और यूरोपीय संघ के बीच मुक्त व्यापार समझौता पर  हस्ताक्षर हुए।",
+    "categories": [
+      "Breaking News",
+      "National"
+    ],
+    "pub_date": "2026-12-16T15:16:07+00:00",
+    "image_url": "https://www.livehindustan.com/lh-img/smart/img/2026/12/16/1200x900/Belgium-EU-India-2_1797434116784_ENJU_1797434127726_KhmN_e5dd05fe-40af-49a7-9a35-5bf47fa4937b_UdJ1.jpg",
+    "source_name": "LIVEHINDUSTAN.COM"
+  },
+  {
     "link": "https://www.tv9hindi.com/state/bihar/who-is-dr-manju-geeta-mishra-doctor-who-saved-nishant-kumar-life-bihar-health-minister-3995109.html",
     "title": "कौन हैं डॉ. मंजू गीता मिश्रा, जिन्होंने बचाई थी निशांत कुमार की जान? स्वास्थ्य मंत्री ने सुनाया अनसुना किस्सा",
     "description": "पटना की डॉक्टर मंजू गीता मिश्रा का स्वास्थ्य मंत्री निशांत कुमार ने एक कार्यक्रम में जिक्र किया. निशांत ने कहा कि अगर जन्म के समय डॉक्टर आंटी ने उनकी देखभाल न की होती तो शायद आज वह जिंदा नहीं होते.",
@@ -12,19 +57,19 @@
   },
   {
     "link": "https://www.tv9hindi.com/india/pm-narendra-modi-india-european-union-sign-landmark-free-trade-agreement-fta-brussels-mother-of-all-deals-3995137.html",
-    "title": "ब्रसेल्स में PM मोदी की मौजूदगी में भारत-यूरोपीय संघ के बीच मदर ऑफ ऑल डील्स पर दस्तखत",
-    "description": "प्रधानमंत्री नरेंद्र मोदी की मौजूदगी में भारत और भारत-यूरोपीय संघ के बीच मुक्त व्यापार समझौते पर करार हो गया है.",
+    "title": "भारत-यूरोपीय संघ के बीच नए युग की शुरुआत, ब्रसेल्स में PM मोदी की मौजूदगी में दोनों के बीच ‘मदर ऑफ ऑल डील्स’ पर करार",
+    "description": "प्रधानमंत्री नरेंद्र मोदी की मौजूदगी में भारत और यूरोपीय संघ के बीच ऐतिहासिक मुक्त व्यापार समझौते पर करार हो गया है.",
     "categories": [
       "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-16T15:12:07+00:00",
-    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/narendra-modi-x-bjp.jpg",
+    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/india-eu-deal-x.jpg",
     "source_name": "TV9HINDI.COM"
   },
   {
     "link": "https://www.aajtak.in/business/news/story/india-eu-trade-deal-wine-cars-bread-chocolate-cheaper-in-india-tutd-dskc-2723451-2026-12-16?utm_source=rssfeed",
-    "title": "शराब, कार, ब्रेड और चॉकलेट... ये चीजें हो जाएंगी सस्‍ती, एकसाथ 27 देशों से डील डन",
+    "title": "भारत-यूरोप के बीच ऐतिहासिक ट्रेड डील डन, शराब, कार, ब्रेड और चॉकलेट... ये चीजें हो जाएंगी सस्‍ती",
     "description": "भारत और यूरोपीय संघ के बीच फ्री ट्रेड एग्रीमेंट साइन हो चुका है. इस डील से बहुत सी चीजें भारत में सस्‍ती हो जाएंगी, क्‍योंकि इन वस्‍तुओं पर हैवी टैरिफ कम हो रहा है. खासकर, भारत में शराब, कार और चॉकलेट जैसी चीजों के दाम घटने वाले हैं.",
     "categories": [
       "Business"
@@ -162,10 +207,9 @@
   },
   {
     "link": "https://www.aajtak.in/world/story/bangladesh-akhand-bangla-map-hasnat-abdullah-nasiruddin-patwary-ncp-indian-territory-ntcppl-dskc-2723475-2026-12-16?utm_source=rssfeed",
-    "title": "विजय दिवस पर बांग्लादेशी नेताओं का &#039;अखंड बांग्ला&#039; मैप, भारत के इलाकों को दिखाया अपना",
+    "title": "बांग्लादेशी नेताओं का &#039;अखंड बांग्ला&#039; मैप, भारत के इलाकों पर दावा",
     "description": "भारत द्वारा बांग्लादेश को आज़ाद कराने में मदद करने के 55 साल बाद बांग्लादेश के दो राजनेताओं ने 'विजय दिवस' के मौके पर एक विवादित नक्शा जारी किया.  इस नक्शे में भारत के कई क्षेत्र दिखाए गए हैं. भारत-विरोधी इन दो नेताओं द्वारा साझा किया गया यह उकसावे वाला 'अखंड बांग्ला' नक्शा ऐसे समय में सामने आया है जब 1971 के इतिहास को फिर से लिखने की कोशिशें हो रही हैं.",
     "categories": [
-      "Breaking News",
       "World"
     ],
     "pub_date": "2026-12-16T14:49:22+00:00",
@@ -206,6 +250,18 @@
     "pub_date": "2026-12-16T14:47:21+00:00",
     "image_url": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/16/1797432431459/sizes/lt-am-naik-dies-e13afb-hero.webp",
     "source_name": "PRABHATKHABAR.COM"
+  },
+  {
+    "link": "https://www.patrika.com/cricket-news/ind-vs-sl-2nd-odi-india-middle-order-concern-world-cup-2027-21229390",
+    "title": "IND vs SL 2nd ODI: वर्ल्ड कप 2027 के लिए कितना तैयार है भारत? श्रीलंका के खिलाफ मध्यक्रम ने फिर किया निराश",
+    "description": "IND vs SL 2nd ODI: भारत और श्रीलंका के बीच तीन वनडे मैचों की सीरीज का दूसरा मुकाबला बेंगलुरु के एम. चिन्नास्वामी स्टेडियम में खेला जा रहा है। इस मैच में पहले बल्लेबाजी करते हुए भारतीय टीम ने 50 ओवर में 8 विकेट के नुकसान पर 397 रन का बड़ा स्कोर बनाया। इतने बड़े स्कोर के बावजूद भारतीय बल्लेबाजी को लेकर कई सवाल खड़े हो रहे हैं। इसकी बड़ी वजह टीम का मध्यक्रम है, जो लगातार दूसरे मैच में उम्मीद के मुताबिक प्रदर्शन नहीं कर सका। आगामी वनडे वर्ल्ड कप को देखते हुए टीम की इस कमजोरी पर चर्चा तेज हो गई है।",
+    "categories": [
+      "Breaking News",
+      "Sports"
+    ],
+    "pub_date": "2026-12-16T14:46:17+00:00",
+    "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Ishan-Kishan-1.webp",
+    "source_name": "PATRIKA.COM"
   },
   {
     "link": "https://www.tv9hindi.com/videos/rahul-gandhi-attacks-bjp-tribal-rights-adivasi-jal-jungle-zameen-ownership-3995110.html",
@@ -276,6 +332,17 @@
     "pub_date": "2026-12-16T14:40:04+00:00",
     "image_url": null,
     "source_name": "AAJTAK.IN"
+  },
+  {
+    "link": "https://www.patrika.com/world-news/nvidia-chips-worth-200-million-dollars-stolen-recovered-us-police-california-21229417",
+    "title": "हॉलीवुड फिल्म जैसी चोरी: दो ट्रकों में लदी थीं 200 मिलियन डॉलर की Nvidia चिप्स, 2 गिरफ्तार",
+    "description": "Nvidia Chips Stolen: दक्षिणी कैलिफोर्निया (अमेरिका) की पुलिस ने चोरी किए गए दो बड़े ट्रकों से 200 मिलियन अमेरिकी डॉलर (लगभग 1,680 करोड़ रुपये) से अधिक कीमत की एनवीडिया (Nvidia) कंप्यूटर चिप्स बरामद की हैं। इस मामले में पुलिस ने दो संदिग्धों को गिरफ्तार किया है।",
+    "categories": [
+      "World"
+    ],
+    "pub_date": "2026-12-16T14:39:22+00:00",
+    "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Nvidia-chips-recovered.webp",
+    "source_name": "PATRIKA.COM"
   },
   {
     "link": "https://ndtv.in/bollywood/20-year-old-singer-sang-rowdy-baby-song-8-years-ago-garnered-1-77-billion-views-on-youtube-actress-played-sita-in-ramayana-12471974#publisher=newsstand",
@@ -361,17 +428,6 @@
     "source_name": "LIVEHINDUSTAN.COM"
   },
   {
-    "link": "https://www.patrika.com/world-news/nvidia-chips-worth-200-million-dollars-stolen-recovered-us-police-california-21229417",
-    "title": "हॉलीवुड फिल्म जैसी चोरी: दो ट्रकों में लदी थीं 200 मिलियन डॉलर की Nvidia चिप्स, 2 गिरफ्तार",
-    "description": "Nvidia Chips Stolen: दक्षिणी कैलिफोर्निया (अमेरिका) की पुलिस ने चोरी किए गए दो बड़े ट्रकों से 200 मिलियन अमेरिकी डॉलर (लगभग 1,680 करोड़ रुपये) से अधिक कीमत की एनवीडिया (Nvidia) कंप्यूटर चिप्स बरामद की हैं। इस मामले में पुलिस ने दो संदिग्धों को गिरफ्तार किया है।",
-    "categories": [
-      "World"
-    ],
-    "pub_date": "2026-12-16T14:35:02+00:00",
-    "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Nvidia-chips-recovered.webp",
-    "source_name": "PATRIKA.COM"
-  },
-  {
     "link": "https://www.tv9hindi.com/knowledge/french-fries-origin-france-or-belgium-controversy-pm-modi-arrived-3995089.html",
     "title": "फ्रांस या बेल्जियम, फ्रेंच फ्राइज कहां से आई? PM मोदी के दौरे से चर्चा में",
     "description": "फ्रेंच फ्राइज फ्रांस की देन है या बेल्जियम की? PM मोदी के बेल्जियम दौरे के बीच जानिए नामुर और पेरिस की कहानी, विवाद की वजह और इसके नाम का राज.",
@@ -398,6 +454,7 @@
     "title": "सहारा में जमा पैसा कैसे मिलेगा वापस? 5 स्टेप में समझें पूरा प्रोसेस",
     "description": "सुप्रीम कोर्ट ने सहारा-सेबी रिफंड खाते से 5,000 करोड़ रुपये अतिरिक्त जारी करने और रिफंड की समयसीमा 31 दिसंबर 2027 तक बढ़ाने का आदेश दिया है. पैसा वापस पाने का तरीका जानने के लिए पढ़िए पूरी स्टोरी...",
     "categories": [
+      "Breaking News",
       "Business"
     ],
     "pub_date": "2026-12-16T14:31:27+00:00",
@@ -530,18 +587,6 @@
     "pub_date": "2026-12-16T14:16:38+00:00",
     "image_url": null,
     "source_name": "AAJTAK.IN"
-  },
-  {
-    "link": "https://www.patrika.com/cricket-news/ind-vs-sl-2nd-odi-india-middle-order-concern-world-cup-2027-21229390",
-    "title": "IND vs SL 2nd ODI: वर्ल्ड कप 2027 के लिए कितना तैयार है भारत? श्रीलंका के खिलाफ मध्यक्रम ने फिर किया निराश",
-    "description": "IND vs SL 2nd ODI: भारत और श्रीलंका के बीच तीन वनडे मैचों की सीरीज का दूसरा मुकाबला बेंगलुरु के एम. चिन्नास्वामी स्टेडियम में खेला जा रहा है। इस मैच में पहले बल्लेबाजी करते हुए भारतीय टीम ने 49.5 ओवर में 8 विकेट के नुकसान पर 397 रन का बड़ा स्कोर बनाया। इतने बड़े स्कोर के बावजूद भारतीय बल्लेबाजी को लेकर कई सवाल खड़े हो रहे हैं। इसकी बड़ी वजह टीम का मध्यक्रम है, जो लगातार दूसरे मैच में उम्मीद के मुताबिक प्रदर्शन नहीं कर सका। आगामी वनडे वर्ल्ड कप को देखते हुए टीम की इस कमजोरी पर चर्चा तेज हो गई है।",
-    "categories": [
-      "Breaking News",
-      "Sports"
-    ],
-    "pub_date": "2026-12-16T14:16:23+00:00",
-    "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Ishan-Kishan-1.webp",
-    "source_name": "PATRIKA.COM"
   },
   {
     "link": "https://www.livehindustan.com/national/drugs-seized-from-home-mumbai-influencer-nagma-shaikh-arrested-201797429942323.html",
@@ -709,7 +754,6 @@
     "title": "कमल की हत्या पर पंजाब में आंदोलन करेगी कांग्रेस, AAP ने जिम्मेदारी चंडीगढ़ पर डाली; मांगा अमित शाह का इस्तीफा",
     "description": "कांग्रेस नेता कमल किशोर शर्मा की हत्या के विरोध में पार्टी ने बड़े पैमाने पर प्रदर्शन करने का फैसला किया है. गुरुवार को पंजाब के सभी जिला मुख्यालयों पर कांग्रेस कार्यकर्ता सड़कों पर उतरेंगे. इस दौरान कैंडल मार्च निकाले जाएंगे और काले झंडे लेकर विरोध प्रदर्शन किया जाएगा.",
     "categories": [
-      "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-16T14:01:31+00:00",
@@ -2253,52 +2297,5 @@
     "pub_date": "2026-12-16T12:10:53+00:00",
     "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c258/live/b5c11ad0-f703-11f1-8356-f92457f632dc.jpg",
     "source_name": "BBC.COM"
-  },
-  {
-    "link": "https://www.aajtak.in/sports/cricket/story/rohit-sharma-slams-179-off-122-balls-against-sri-lanka-in-2nd-odi-gautam-gambhir-gives-standing-ovation-most-150-plus-scores-record-dskc-2723358-2026-12-16?utm_source=rssfeed",
-    "title": "दोहरा शतक से चूकने पर टूटा रोहित का दिल, गंभीर ने दिया स्टैंडिंग ओवेशन",
-    "description": "रोहित शर्मा ने बेंगलुरु के एम चिन्नास्वामी स्टेडियम में अपने ओडीआई करियर का 37वां शतक लगाया. रोहित ने वाइजैग वनडे में भी शतकीय पारी खेली थी. हालांकि विराट कोहली बेंगलुरु वनडे में कमाल नहीं कर पाए",
-    "categories": [
-      "Breaking News",
-      "Sports"
-    ],
-    "pub_date": "2026-12-16T12:10:51+00:00",
-    "image_url": null,
-    "source_name": "AAJTAK.IN"
-  },
-  {
-    "link": "https://www.aajtak.in/entertainment/bollywood-news/story/sunita-ahuja-emotional-prays-ayodhya-son-yashvardhan-hero-ki-horrin-debut-chants-jai-shree-ram-govinda-missing-tmovb-dskc-2723265-2026-12-16?utm_source=rssfeed",
-    "title": "बेटे के लिए अयोध्या पहुंचीं सुनीता, मांगी दुआ, हुईं भावुक",
-    "description": "बॉलीवुड अभिनेता गोविंदा की पत्नी सुनीता आहूजा अपने बेटे यशवर्धन आहूजा के साथ फिल्म 'हीरो की हॉररीन' से डेब्यू कर रही हैं. रिलीज से पहले सुनीता पहली बार अयोध्या पहुंचीं और रामलला के दर्शन कर बेटे की सफलता के लिए मन्नत मांगी.",
-    "categories": [
-      "Entertainment"
-    ],
-    "pub_date": "2026-12-16T12:10:04+00:00",
-    "image_url": null,
-    "source_name": "AAJTAK.IN"
-  },
-  {
-    "link": "https://www.tv9hindi.com/sports/cricket-news/bcci-announce-action-on-ipl-retiring-players-ban-from-ipl-bcci-events-legal-action-3994864.html",
-    "title": "बायकॉट, बैन और कानूनी कार्रवाई… IPL से रिटायर होने वालों पर बरसी BCCI, बड़े एक्शन का ऐलान",
-    "description": "मार्को यानसन, मिचेल मार्श और लियम लिविंगस्टन को IPL टीमों ने रिटेन किया था लेकिन इसके बावजूद तीनों ने IPL से रिटायरमेंट का फैसला कर लिया. इनमें से मार्श और लिविंगस्टन ने तो PSL का दामन थाम लिया.",
-    "categories": [
-      "Breaking News",
-      "Sports"
-    ],
-    "pub_date": "2026-12-16T12:09:47+00:00",
-    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/bcci-bans-ipl-retiree-players-pti.jpeg",
-    "source_name": "TV9HINDI.COM"
-  },
-  {
-    "link": "https://www.tv9hindi.com/entertainment/bollywood-news/sanjay-dutt-team-issues-clarification-copyright-dispute-solaire-club-mumbai-3994894.html",
-    "title": "कॉपीराइट विवाद में फंसे संजय दत्त! क्लब में बिना इजाजत गाना बजाने पर FIR की मांग, टीम ने दी सफाई",
-    "description": "बिना लाइसेंस मुंबई के एक क्लब में गाना बजाने पर हुए विवाद में एक्टर संजय दत्त का नाम सामने आया है. इस मामले में एक्टर की टीम ने सफाई दी है और कहा है कि इस क्लब से उनका लेना-देना नहीं है.",
-    "categories": [
-      "Breaking News",
-      "Entertainment"
-    ],
-    "pub_date": "2026-12-16T12:09:35+00:00",
-    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/actor-sanjay-dutt.jpg",
-    "source_name": "TV9HINDI.COM"
   }
 ]
