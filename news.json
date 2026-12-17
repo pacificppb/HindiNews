@@ -1,16 +1,5 @@
 [
   {
-    "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-18",
-    "title": "पढ़ें 18 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
-    "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-18T07:00:13+00:00",
-    "image_url": null,
-    "source_name": "AMARUJALA.COM"
-  },
-  {
     "link": "https://www.amarujala.com/india-news/abhijit-dipke-slams-maharashtra-govt-s-relief-package-for-farmers-calls-it-meagre-not-realistic-2026-12-18",
     "title": "महाराष्ट्र: फडणवीस सरकार के किसान राहत पैकेज को दीपके ने बताया नाकाफी, कहा- 2 हजार रुपये में परिवार कैसे चलेगा",
     "description": "Abhijit Dipke slams Maharashtra govt's relief package for farmers; calls it meagre, not realistic - महाराष्ट्र: फडणवीस सरकार के किसान राहत पैकेज को दीपके ने बताया नाकाफी, कहा- 2 हजार रुपये में परिवार कैसे चलेगा",
@@ -18,6 +7,29 @@
       "National"
     ],
     "pub_date": "2026-12-18T06:46:11+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
+    "link": "https://www.aajtak.in/india/news/story/uttarakhand-kashipur-massive-fire-electronic-warehouse-cylinder-blasts-panic-ntc-dhrj-rpti-2724444-2026-12-18?utm_source=rssfeed",
+    "title": "काशीपुर में भीषण आग से अफरा-तफरी, सिलेंडरों के धमाकों से इलाके में दहशत",
+    "description": "काशीपुर के महेशपुरा मोहल्ले में देर रात एक इलेक्ट्रॉनिक गोदाम में भीषण आग लग गई, जिसकी चपेट में पास का एक मकान भी आ गया. गोदाम में रखे गैस और ऑक्सीजन सिलेंडरों में धमाकों से इलाके में दहशत फैल गई. फिलहाल करीब एक दर्जन दमकल गाड़ियां आग बुझाने में जुटी हैं.",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-17T19:38:27+00:00",
+    "image_url": null,
+    "source_name": "AAJTAK.IN"
+  },
+  {
+    "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-18",
+    "title": "पढ़ें 18 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
+    "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
+    "categories": [
+      "Breaking News",
+      "National"
+    ],
+    "pub_date": "2026-12-17T19:30:31+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
   },
@@ -2304,16 +2316,5 @@
     "pub_date": "2026-12-17T13:57:06+00:00",
     "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Gautam-Gambhir-2-1.webp",
     "source_name": "PATRIKA.COM"
-  },
-  {
-    "link": "https://www.tv9hindi.com/india/punjab-assembly-speaker-disqualifies-2-aap-mlas-for-defection-joins-bjp-sad-polls-2027-3996082.html",
-    "title": "पंजाबः स्पीकर का बड़ा फैसला, AAP के 2 विधायकों की सदस्यता रद्द, दोनों छोड़ चुके हैं पार्टी",
-    "description": "स्पीकर कुलतार सिंह संधवां ने ये कार्रवाई आम आदमी पार्टी की मुख्य सचेतक और विधायक बलजिंदर कौर की ओर से 2 दिन पहले 15 दिसंबर को दाखिल याचिका पर की है.",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-17T13:53:33+00:00",
-    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/aap-mla-disqualified-punajb.jpeg",
-    "source_name": "TV9HINDI.COM"
   }
 ]
