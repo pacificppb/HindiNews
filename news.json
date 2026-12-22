@@ -1,16 +1,5 @@
 [
   {
-    "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-23",
-    "title": "पढ़ें 23 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
-    "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-23T07:00:13+00:00",
-    "image_url": null,
-    "source_name": "AMARUJALA.COM"
-  },
-  {
     "link": "https://www.amarujala.com/india-news/nirmala-sitharaman-hits-back-at-opposition-over-adani-cites-congress-government-role-in-vizhinjam-port-2026-12-23",
     "title": "संसद: 'विझिंजम पोर्ट प्रोजेक्ट किसने अदाणी को दिया?' सीतारमण ने कांग्रेस के दोहरे रवैये पर उठाए सवाल",
     "description": "संसद: 'विझिंजम पोर्ट प्रोजेक्ट किसने अदाणी को दिया?' लोकसभा में सीतारमण ने कांग्रेस के दोहरे रवैये पर उठाए सवाल",
@@ -20,6 +9,29 @@
     "pub_date": "2026-12-23T06:52:05+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
+  },
+  {
+    "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-23",
+    "title": "पढ़ें 23 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
+    "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
+    "categories": [
+      "Breaking News",
+      "National"
+    ],
+    "pub_date": "2026-12-22T19:30:50+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
+    "link": "https://www.livehindustan.com/national/insult-and-mockery-dipke-slams-fadnavis-govt-over-rs-2000-monthly-drought-relief-201797967345984.html",
+    "title": "2000 रुपए महीने में घर चलाकर दिखाएं, अभिजीत अभिजीत दिपके की सीएम फडणवीस को चुनौती",
+    "description": "कॉकरोच जनता पार्टी के अभिजीत दिपके ने महाराष्ट्र के मुख्यमंत्री देवेंद्र फडणवीस को चुनौती दी है कि महज 2,000 रुपए में महीने भर अपना घर चलाकर दिखाएं। दिपके ने किसानों की आर्थिक बदहाली को महाराष्ट्र सरकार के खिलाफ सीधे राजनीतिक मुद्दे के रूप में उठाया है।",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-22T19:30:40+00:00",
+    "image_url": "https://www.livehindustan.com/lh-img/smart/img/2026/12/22/1200x900/Abhijeet_Dipke__1797967730178_gG96_1797967730417_coBI_cad7923a-c253-4506-afaa-a6188586d897_xgHe.jpg",
+    "source_name": "LIVEHINDUSTAN.COM"
   },
   {
     "link": "https://www.livehindustan.com/national/nirmala-sitharaman-hits-back-at-opposition-cites-congress-govt-role-in-vizhinjam-port-201797965809911.html",
@@ -2307,17 +2319,5 @@
     "pub_date": "2026-12-22T14:16:56+00:00",
     "image_url": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/22/1797948994352/sizes/champai-soren-46708e-hero.webp",
     "source_name": "PRABHATKHABAR.COM"
-  },
-  {
-    "link": "https://www.aajtak.in/india/news/story/delhi-respiratory-diseases-influenza-cases-air-pollution-health-advisory-jp-nadda-ntc-pvp-dskc-2728381-2026-12-22?utm_source=rssfeed",
-    "title": "दिल्ली में प्रदूषण से कितनी मौतें? राज्यसभा में क्या बोले जेपी नड्डा",
-    "description": "दिल्ली में अक्टूबर 2023 से दिसंबर 2026 तक सांस संबंधी गंभीर बीमारियों और इन्फ्लूएंजा जैसे लक्षणों के 2.43 लाख से अधिक मामले दर्ज किए गए हैं.",
-    "categories": [
-      "Breaking News",
-      "National"
-    ],
-    "pub_date": "2026-12-22T14:14:13+00:00",
-    "image_url": null,
-    "source_name": "AAJTAK.IN"
   }
 ]
