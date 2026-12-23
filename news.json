@@ -15,9 +15,10 @@
     "title": "पढ़ें 24 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
     "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
     "categories": [
+      "Breaking News",
       "National"
     ],
-    "pub_date": "2026-12-24T07:00:13+00:00",
+    "pub_date": "2026-12-23T19:30:49+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
   },
@@ -136,6 +137,17 @@
     "source_name": "TV9HINDI.COM"
   },
   {
+    "link": "https://ndtv.in/india/jammu-and-kashmir-12-year-old-madrasa-student-allegedly-raped-caretaker-arrested-12506003#publisher=newsstand",
+    "title": "मदरसे की 12 साल की छात्रा से रेप का आरोप, केयरटेकर गिरफ्तार... कोर्ट ने 4 दिन की पुलिस रिमांड पर भेजा",
+    "description": "जम्मू-कश्मीर  में एक नाबालिग लड़की से रेप के मामले में पुलिस ने बड़ा एक्शन किया है.",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-23T18:07:56+00:00",
+    "image_url": "https://c.ndtvimg.com/2026-12/1lyt43bt9_delhi_625x300_23_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "source_name": "NDTV.IN"
+  },
+  {
     "link": "https://www.tv9hindi.com/india/jammu-kashmir-border-security-infiltration-alert-loc-ib-vigilance-4001732.html",
     "title": "जम्मू-कश्मीर में घुसपैठ की साजिशों पर सुरक्षा बलों की पैनी नजर, LoC से लेकर IB तक बढ़ी चौकसी",
     "description": "पहाड़ी इलाकों में लगातार हो रही बर्फबारी के चलते LoC से घुसपैठ के कई रास्ते बंद हो गए हैं. सुरक्षा बलों ने आशंका जताई है कि आतंकी अंतरराष्ट्रीय सीमा के रास्ते घुसपैठ करने की नापाक कोशिश कर सकते हैं.",
@@ -170,6 +182,18 @@
     "pub_date": "2026-12-23T18:05:17+00:00",
     "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/hanumangarh-news.jpg",
     "source_name": "TV9HINDI.COM"
+  },
+  {
+    "link": "https://ndtv.in/punjab-news/guru-randhawa-house-firing-case-one-accused-injured-and-arrested-in-batala-police-encounter-second-accused-absconding-12505989#publisher=newsstand",
+    "title": "गुरु रंधावा के घर फायरिंग करने वाले आरोपियों से पुलिस की मुठभेड़, एक को लगी गोली, दूसरा फरार",
+    "description": "पंजाबी सिंगर गुरु रंधावा के घर फायरिंग मामले में बड़ा एक्शन",
+    "categories": [
+      "Breaking News",
+      "National"
+    ],
+    "pub_date": "2026-12-23T18:03:37+00:00",
+    "image_url": "https://c.ndtvimg.com/2026-12/menj05d36_guru-randhawa_625x300_23_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "source_name": "NDTV.IN"
   },
   {
     "link": "https://www.indiatv.in/world/asia/japan-parliament-approves-historic-31-seat-cut-lower-house-strength-to-drop-from-465-to-434-2026-12-23-1261265",
@@ -2259,29 +2283,5 @@
     "pub_date": "2026-12-23T13:59:15+00:00",
     "image_url": null,
     "source_name": "AAJTAK.IN"
-  },
-  {
-    "link": "https://www.prabhatkhabar.com/national/vande-bharat-train-kashmir-minus-20-degrees-heavy-snowfall-how-it-works",
-    "title": "Video: माइनस 20 डिग्री की ठंड, चारों तरफ बर्फ... फिर भी कश्मीर में फर्राटा भरती है वंदे भारत, जानें कैसे",
-    "description": "कश्मीर की कड़ाके की ठंड में वंदे भारत ट्रेन माइनस 20°C तापमान में भी सुचारू रूप से कैसे चलती है? जानें इसकी विशेष तकनीक, हीटिंग, डीफॉगिंग और ब्रेकिंग सिस्टम के बारे में.\nThe post Video: माइनस 20 डिग्री की ठंड, चारों तरफ बर्फ... फिर भी कश्मीर में फर्राटा भरती है वंदे भारत, जानें कैसे appeared first on Prabhat Khabar.",
-    "categories": [
-      "Breaking News",
-      "National",
-      "Technology"
-    ],
-    "pub_date": "2026-12-23T13:57:35+00:00",
-    "image_url": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/23/1798033763065/sizes/vande-bharat-express-train-4605b8-hero.webp",
-    "source_name": "PRABHATKHABAR.COM"
-  },
-  {
-    "link": "https://ndtv.in/utility-news/railway-property-damages-will-attract-heavy-penalty-punishment-under-new-railways-amendment-bill-2026-details-12503474#publisher=newsstand",
-    "title": "ट्रेन से कंबल-तौलिया चुराया तो 2 हजार का जुर्माना, पथराव किया तो 10 हजार देने होंगे, रेलवे ला रहा नया कानून",
-    "description": "Railway Property Damage Rules: रेलवे संपत्ति में तोड़फोड़ पर भारी जुर्माना",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-23T13:54:06+00:00",
-    "image_url": "https://c.ndtvimg.com/2026-12/rlpd13c0o_railway-property-damage-rules_625x300_23_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-    "source_name": "NDTV.IN"
   }
 ]
