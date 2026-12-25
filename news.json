@@ -1,5 +1,16 @@
 [
   {
+    "link": "https://navbharattimes.indiatimes.com/india/bharat-forge-led-consortium-confirms-won-15k-cr-amca-project/articleshow/137047964.cms",
+    "title": "AMCA प्रोजेक्ट को मिली नई धार, भारत फोर्ज के कंसोर्टियम को मिला 15000 करोड़ का मेगा प्रोजेक्ट",
+    "description": "AMCA का पहला प्रोटोटाइप 2029 तक तैयार होने की उम्मीद है, जिसमें GE के F414 इंजन का इस्तेमाल किया जाएगा। भारतीय वायु सेना की योजना 2035 से AMCA के सात स्क्वाड्रन शामिल करने की है।",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-25T18:24:47+00:00",
+    "image_url": "https://static.langimg.com/nbt/thumb/137048059/amca.jpg?imgsize=2380924&width=1600&height=900&resizemode=75",
+    "source_name": "NAVBHARATTIMES.INDIATIMES.COM"
+  },
+  {
     "link": "https://www.tv9hindi.com/sports/cricket-news/ind-vs-sl-3rd-t20i-ajit-agarkar-urges-gautam-gambhir-shreyas-iyer-to-pick-mohammed-siraj-4003639.html",
     "title": "IND vs SL: 10 महीने से नहीं खेला T20I मैच, इस खिलाड़ी के सपोर्ट में उतरे अजीत अगरकर, गंभीर-अय्यर से बड़ी मांग",
     "description": "IND vs SL 3rd T20I: श्रीलंका के खिलाफ खेले जाने वाले टी20 सीरीज से पहले पूर्व चीफ सिलेक्टर अजीत अगरकर ने 32 साल के एक तेज गेंदबाज को खिलाने की मांग की है. इस खिलाड़ी को 10 महीने से मौके का इंतजार है.",
@@ -32,6 +43,17 @@
     "pub_date": "2026-12-25T18:15:02+00:00",
     "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/akhilesh-yadav-gujarat-shree-krishna.jpg",
     "source_name": "TV9HINDI.COM"
+  },
+  {
+    "link": "https://www.aajtak.in/india/news/story/pakistani-father-three-sons-arrested-igi-airport-fake-indian-passports-ntc-pvzs-dskc-2731158-2026-12-25?utm_source=rssfeed",
+    "title": "IGI एयरपोर्ट पर पाकिस्तानी पिता और उसके तीन बेटे गिरफ्तार",
+    "description": "दिल्ली के IGI एयरपोर्ट पर पाकिस्तानी पिता और उसके तीन बेटों को गिरफ्तार किया गया है. आरोप है कि उन्होंने फर्जी दस्तावेजों से भारतीय पासपोर्ट बनवाए और करीब 12 साल तक भारत में रहे. जानें क्या है पूरा मामला.",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-25T18:02:46+00:00",
+    "image_url": null,
+    "source_name": "AAJTAK.IN"
   },
   {
     "link": "https://www.tv9hindi.com/state/bihar/bhagalpur-road-accident-3-killed-3-injured-tractor-cng-auto-collision-4003624.html",
@@ -433,6 +455,18 @@
     "pub_date": "2026-12-25T16:42:00+00:00",
     "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/ranbir-kapoor-ramayana-50-days-collection.jpg",
     "source_name": "TV9HINDI.COM"
+  },
+  {
+    "link": "https://www.patrika.com/world-news/sheikh-hasina-return-bangladesh-violence-fears-benapole-border-21312171",
+    "title": "शेख हसीना की वापसी से पहले बांग्लादेश में हिंसा का डर, सीमा पर सुरक्षा बढ़ी, लोगों को 2024 की याद",
+    "description": "Sheikh Hasina: बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की प्रस्तावित वापसी से पहले देश के सीमावर्ती इलाकों में एक बार फिर हिंसा और अशांति का डर सताने लगा है। AFP की रिपोर्ट के अनुसार हसीना की पार्टी अवामी लीग ने ऐलान किया है कि वह 28 दिसंबर को भारत-बांग्लादेश सीमा के बेनापोल क्रॉसिंग के रास्ते बांग्लादेश लौटेंगी। पार्टी ने अपने समर्थकों से बड़ी संख्या में जुटने की अपील की है। इस घोषणा के बाद सीमा से सटे जेसोर जिले के कई निवासियों ने नई हिंसा की आशंका जताई है।",
+    "categories": [
+      "Breaking News",
+      "World"
+    ],
+    "pub_date": "2026-12-25T16:39:50+00:00",
+    "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Sheikh-Hasinasdafdf.webp",
+    "source_name": "PATRIKA.COM"
   },
   {
     "link": "https://www.tv9hindi.com/state/uttar-pradesh/cm-yogi-reviews-magh-mela-preparations-prayagraj-4003573.html",
@@ -2294,42 +2328,5 @@
     "pub_date": "2026-12-25T13:15:05+00:00",
     "image_url": "https://c.ndtvimg.com/2026-12/oq56uvmln_shah-rukh_625x300_25_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
     "source_name": "NDTV.IN"
-  },
-  {
-    "link": "https://www.livehindustan.com/national/he-is-not-single-tees-maar-khan-leader-who-can-defeat-fascism-alone-cpim-leader-slams-rahul-gandhi-over-traitor-jibe-201798203748289.html",
-    "title": "'अकेला वही तीस मार खां नहीं'; इंडिया गठबंधन का एक और दल राहुल गांधी से खफा? बताया मोदी-शाह वाला डर",
-    "description": "राहुल गांधी ने सवाल किया कि अगर ऐसे लोगों को 'गद्दार' नहीं कहा जाएगा तो फिर और क्या कहा जाएगा? उन्होंने कहा कि लोगों के मन में इस बारे में स्पष्टता होनी चाहिए। कोई बीच का रास्ता नहीं है।",
-    "categories": [
-      "Breaking News",
-      "National"
-    ],
-    "pub_date": "2026-12-25T13:14:56+00:00",
-    "image_url": "https://www.livehindustan.com/lh-img/smart/img/2026/12/25/1200x900/Rahul_Gandhi_and_Hannan_Mollah_1798204748680_8sVl_1798204755546_hemC_82f0aed3-83cc-4d46-808b-39237e7bf83a_EHLS.jpg",
-    "source_name": "LIVEHINDUSTAN.COM"
-  },
-  {
-    "link": "https://www.tv9hindi.com/trending/indian-student-reveals-costs-to-study-mbbs-in-kyrgyzstan-4003498.html",
-    "title": "किर्गिस्तान में MBBS की पढ़ाई कितने रुपये में होती है? 21 साल की छात्रा ने खोला खर्च का राज",
-    "description": "महाराष्ट्र की 21 साल की छात्रा अक्षदा किर्गिस्तान में MBBS की पढ़ाई कर रही हैं. उन्होंने बताया कि छह साल के मेडिकल कोर्स पर करीब 40 लाख रुपये खर्च हो सकते हैं.",
-    "categories": [
-      "Breaking News",
-      "Entertainment"
-    ],
-    "pub_date": "2026-12-25T13:14:53+00:00",
-    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/kyrgyzstan-mbbs-cost.jpg",
-    "source_name": "TV9HINDI.COM"
-  },
-  {
-    "link": "https://www.prabhatkhabar.com/entertainment/bollywood/shah-rukh-khan-king-worldwide-box-office-collection",
-    "title": "शाहरुख की 'KING' ने दूसरे दिन ही पार किया 100 करोड़ का आंकड़ा, पत्नी गौरी ने शेयर किया वर्ल्डवाइड कलेक्शन",
-    "description": "शाहरुख खान की 'KING' ने रिलीज के बाद बॉक्स ऑफिस पर अपनी धाक जमा दी है. गौरी खान ने फिल्म की कमाई का ऐसा आंकड़ा शेयर किया है, जिसने फैंस का ध्यान खींच लिया है. जानिए कितनी हुई अब तक की कमाई.\nThe post शाहरुख की 'KING' ने दूसरे दिन ही पार किया 100 करोड़ का आंकड़ा, पत्नी गौरी ने शेयर किया वर्ल्डवाइड कलेक्शन appeared first on Prabhat Khabar.",
-    "categories": [
-      "Breaking News",
-      "Entertainment",
-      "Technology"
-    ],
-    "pub_date": "2026-12-25T13:14:30+00:00",
-    "image_url": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/25/1798204206306/sizes/shah-rukh-khan-king-worldwide-box-office-collection-3a5ed6-hero.webp",
-    "source_name": "PRABHATKHABAR.COM"
   }
 ]
