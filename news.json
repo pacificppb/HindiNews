@@ -1,5 +1,28 @@
 [
   {
+    "link": "https://www.bbc.com/hindi/articles/cqdrrd8z8vgjo?at_medium=RSS&at_campaign=rss",
+    "title": "शेख़ हसीना की बांग्लादेश वापसी की नई तारीख़ का एलान, अवामी लीग ने लोगों से क्या अपील की",
+    "description": "बांग्लादेश अवामी लीग ने अपने नेताओं, कार्यकर्ताओं और समर्थकों से शेख़ हसीना के स्वागत के लिए बड़ी संख्या में जुटने की अपील की है. पार्टी ने आम नागरिकों को भी शामिल होने का आह्वान किया गया है.",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-25T13:11:44+00:00",
+    "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba50/live/4648c350-0064-11f2-a06d-cf1182b337bc.jpg",
+    "source_name": "BBC.COM"
+  },
+  {
+    "link": "https://www.livehindustan.com/national/bjp-leader-udaybhan-karwariya-demanded-reservation-free-india-rahul-gandhi-attacks-ask-why-is-pm-modi-silent-201798203265570.html",
+    "title": "भाजपा नेता ने की आरक्षण मुक्त भारत की मांग तो बरसे राहुल गांधी, बोले- पीएम मोदी चुप क्यों?",
+    "description": "कांग्रेस नेता राहुल गांधी ने आरोप लगाया कि भाजपा करवरिया पर कोई ऐक्शन नहीं लेगी। उन्होंने कहा कि मुझे 100 फीसदी यकीन है कि BJP इस नेता पर कोई कार्रवाई नहीं करेगी, उल्टा इसे बढ़ावा देगी। ये कोई अनोखी घटना नहीं।",
+    "categories": [
+      "Breaking News",
+      "National"
+    ],
+    "pub_date": "2026-12-25T13:04:13+00:00",
+    "image_url": "https://www.livehindustan.com/lh-img/smart/img/2026/12/25/1200x900/Rahul_Gandhi_1798203712748_7Alx_1798203712996_GzSM_9bc3d483-87b7-4143-9b20-25a86ae15cee_xdkH.jpg",
+    "source_name": "LIVEHINDUSTAN.COM"
+  },
+  {
     "link": "https://www.tv9hindi.com/business/eqt-backed-straive-files-drhp-3000-crore-ipo-ofs-4003504.html",
     "title": "शेयर बाजार में एक और बड़ी एंट्री! 3,000 करोड़ रुपये का IPO लाएगी AI सर्विस प्रोवाइडर कंपनी",
     "description": "EQT के निवेश वाली डेटा एनालिटिक्स और AI सर्विस कंपनी Straive ने 3,000 करोड़ रुपये तक के IPO के लिए SEBI के पास ड्राफ्ट पेपर जमा किए हैं.",
@@ -47,7 +70,7 @@
   },
   {
     "link": "https://www.aajtak.in/world/story/sheikh-hasina-returing-dhaka-airport-security-bangladesh-news-ntcppl-dskc-2730911-2026-12-25?utm_source=rssfeed",
-    "title": "हिरासत में लिए गए कोलकाता से ढाका आए यात्री, हर पैसेंजर की शिनाख्त",
+    "title": "कोलकाता से ढाका आए यात्री हिरासत में, हर पैसेंजर की हो रही शिनाख्त",
     "description": "बांग्लादेश में शेख हसीना की संभावित वापसी की चर्चाओं के बीच सुरक्षा एजेंसियां अलर्ट पर हैं. ढाका समेत दूसरे एयरपोर्ट पर सुरक्षा बढ़ा दी गई है और भारत से आने वाली हर फ्लाइट पर खास नजर रखी जा रही है.",
     "categories": [
       "World"
@@ -105,7 +128,7 @@
   },
   {
     "link": "https://www.tv9hindi.com/world/bangladesh-lockdown-awami-league-calls-48-hour-shutdown-amidst-political-tensions-4003490.html",
-    "title": "बांग्लादेश में फिर 48 घंटे का लॉकडाउन, शेख हसीना की वापसी को लेकर अवामी लीग का ऐलान",
+    "title": "बांग्लादेश में फिर 48 घंटे का लॉकडाउन, आवामी लीग का दावा- 28 दिसंबर को स्वदेश लौटेंगीं शेख हसीना",
     "description": "आवामी लीग ने 26 और 27 दिसंबर को बांग्लादेश में 48 घंटे के देशव्यापी लॉकडाउन की घोषणा की है. शेख हसीना की संभावित वापसी और राजनीतिक तनाव के बीच यह आह्वान किया गया है.",
     "categories": [
       "World"
@@ -360,7 +383,6 @@
     "title": "CM कमल योजना की लिस्‍ट में आपका नाम है या नहीं, कैसे करें चेक?",
     "description": "सीएम कमल योजना के तहत अभी तक सिर्फ 1 करोड़ महिलाओं के खाते में पैसे भेजे गए हैं, लेकिन अभी 2 करोड़ से ज्‍यादा महिलाओं के खाते में स्‍टेटस पेंडिंग है. आइए जानते हैं कैसे आप स्‍टेटस की जांच कर पाएंगे.",
     "categories": [
-      "Breaking News",
       "Business"
     ],
     "pub_date": "2026-12-25T12:20:44+00:00",
@@ -2259,29 +2281,5 @@
     "pub_date": "2026-12-25T09:34:46+00:00",
     "image_url": null,
     "source_name": "AAJTAK.IN"
-  },
-  {
-    "link": "https://www.indiatv.in/gallery/world-sheikh-hasina-has-returned-to-bangladesh-from-exile-before-why-is-her-return-difficult-third-time-2026-12-25-1261527",
-    "title": "पहले भी निर्वासन से बांग्लादेश लौट चुकी हैं शेख हसीना, तीसरी बार वतन वापसी क्यों है मुश्किल",
-    "description": "शेख हसीना ने वतन वापसी लौटने का ऐलान किया है और वे सड़क रास्ते से या फ्लाइट से बांग्लादेश लौट सकती हैं। लेकिन उनकी वतन वापसी में काफी मुश्किलें हैं। इससे पहले भी हसीना दो बार वतन वापसी कर चुकी हैं।",
-    "categories": [
-      "Breaking News",
-      "National"
-    ],
-    "pub_date": "2026-12-25T09:34:00+00:00",
-    "image_url": "https://resize.indiatv.in/resize/newbucket/1200_675/2026/12/hasina1-1-1798189973.webp",
-    "source_name": "INDIATV.IN"
-  },
-  {
-    "link": "https://www.tv9hindi.com/videos/tourist-rush-in-dalhousie-ahead-of-christmas-and-new-year-traffic-jams-reported-4003339.html",
-    "title": "क्रिसमस-न्यू ईयर पर डलहौजी में सैलानियों की भीड़, गांधी चौक पर जाम",
-    "description": "क्रिसमस और नए साल के जश्न के लिए डलहौजी में पर्यटकों की भीड़ उमड़ रही है. गांधी चौक पर जाम लगा है. अगले तीन दिनों में बर्फबारी की संभावना से सैलानियों का उत्साह बढ़ा है.",
-    "categories": [
-      "Breaking News",
-      "National"
-    ],
-    "pub_date": "2026-12-25T09:33:55+00:00",
-    "image_url": null,
-    "source_name": "TV9HINDI.COM"
   }
 ]
