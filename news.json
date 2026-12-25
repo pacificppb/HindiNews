@@ -22,17 +22,6 @@
     "source_name": "AMARUJALA.COM"
   },
   {
-    "link": "https://www.amarujala.com/india-news/stronger-academic-and-research-ties-with-india-in-2027-says-israel-envoy-designate-sharon-bar-li-2026-12-26",
-    "title": "भारत और इस्राइल की मजबूत होगी साझेदारी: कई संस्थान मिलकर करेंगे शोध; क्या बदलेगा 2027 में?",
-    "description": "भारत और इस्राइल की मजबूत होगी साझेदारी: कई संस्थान मिलकर करेंगे शोध; क्या बदलेगा 2027 में?",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-25T20:09:10+00:00",
-    "image_url": null,
-    "source_name": "AMARUJALA.COM"
-  },
-  {
     "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-26",
     "title": "पढ़ें 26 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
     "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
@@ -40,7 +29,18 @@
       "Breaking News",
       "National"
     ],
-    "pub_date": "2026-12-25T20:00:14+00:00",
+    "pub_date": "2026-12-25T20:30:56+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
+    "link": "https://www.amarujala.com/india-news/stronger-academic-and-research-ties-with-india-in-2027-says-israel-envoy-designate-sharon-bar-li-2026-12-26",
+    "title": "भारत और इस्राइल की मजबूत होगी साझेदारी: कई संस्थान मिलकर करेंगे शोध; क्या बदलेगा 2027 में?",
+    "description": "भारत और इस्राइल की मजबूत होगी साझेदारी: कई संस्थान मिलकर करेंगे शोध; क्या बदलेगा 2027 में?",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-25T20:09:10+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
   },
@@ -326,6 +326,7 @@
     "title": "कश्मीर में बर्फबारी से बदला मौसम, श्रीनगर-अनंतनाग बर्फ से ढके; फ्लाइट डायवर्ट, कई सड़कें बंद",
     "description": "क्रिसमस पर जम्मू-कश्मीर में ताजा बर्फबारी से श्रीनगर, अनंतनाग और ऊंचाई वाले इलाके बर्फ से ढक गए। खराब मौसम के कारण इंडिगो की फ्लाइट मुंबई लौट गई, जबकि मुगल रोड समेत कई प्रमुख रास्तों पर यातायात बंद कर दिया गया।",
     "categories": [
+      "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-25T17:25:00+00:00",
@@ -553,6 +554,18 @@
     "pub_date": "2026-12-25T16:59:00+00:00",
     "image_url": "https://resize.indiatv.in/resize/newbucket/1200_675/2026/12/idf-hamas-1798217783.webp",
     "source_name": "INDIATV.IN"
+  },
+  {
+    "link": "https://www.patrika.com/world-news/sheikh-hasina-return-alternative-border-route-awami-league-21312237",
+    "title": "शेख हसीना की वापसी रोकने की कोशिश हुई तो बदलेंगे बॉर्डर रूट, अवामी लीग के पूर्व मंत्री की चेतावनी",
+    "description": "Sheikh Hasina: बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की प्रस्तावित वतन वापसी को लेकर सियासी हलचल तेज हो गई है। अवामी लीग ने 28 दिसंबर को भारत-बांग्लादेश सीमा के बेनापोल लैंड पोर्ट के रास्ते उनकी वापसी की योजना बनाई है। अब बांग्लादेश के पूर्व शिक्षा मंत्री मोहिबुल हसन चौधरी ने कहा है कि अगर सरकार ने बेनापोल सीमा पर कोई बाधा या टकराव पैदा किया तो पार्टी दूसरे बॉर्डर रूट से भी हसीना को वापस ले जाने की कोशिश करेगी।",
+    "categories": [
+      "Breaking News",
+      "World"
+    ],
+    "pub_date": "2026-12-25T16:55:28+00:00",
+    "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/sheikh-hasina-.webp",
+    "source_name": "PATRIKA.COM"
   },
   {
     "link": "https://www.tv9hindi.com/state/haryana/rohtak-bjp-leader-rajesh-pradhan-office-firing-bike-borne-shooters-cctv-footage-4003599.html",
@@ -1680,7 +1693,6 @@
     "title": "क्या 25 दिसंबर को तुम्हारा बाप पैदा हुआ था? क्रिसमस मनाने वालों पर भड़के बाबा रामदेव",
     "description": "कार्यक्रम के दौरान रामदेव ने कहा, 'हमारे धर्म में किस बात की कमी है कि हम मुसलमान क्यों बनें। हम किसी का अनादर नहीं करते, हम सबके प्रति आदर रखते हैं, लेकिन अपना सम्मान और अपना स्वाभिमान बेचकर नहीं।'",
     "categories": [
-      "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-25T14:32:57+00:00",
@@ -2298,18 +2310,5 @@
     "pub_date": "2026-12-25T13:27:38+00:00",
     "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/25/0c6ef2cd54825f1565c25b8a3f243b6517982050327821368_original.png",
     "source_name": "ABPLIVE.COM"
-  },
-  {
-    "link": "https://www.indiatv.in/india/politics/amit-shah-says-no-crpf-personnel-martyred-in-2026-after-35-40-years-credits-peace-in-india-2026-12-25-1261568",
-    "title": "'इस साल CRPF का एक भी जवान शहीद नहीं हुआ', अमित शाह ने कहा- '35-40 वर्ष बाद ऐसा हुआ'",
-    "description": "केंद्रीय गृह मंत्री अमित शाह ने कहा कि 35-40 साल बाद 2026 ऐसा साल रहा, जब CRPF का एक भी जवान शहीद नहीं हुआ। उन्होंने इसका श्रेय देश में शांति और सुरक्षा बनाए रखने में CRPF के योगदान को दिया।",
-    "categories": [
-      "Breaking News",
-      "National",
-      "Political"
-    ],
-    "pub_date": "2026-12-25T13:26:00+00:00",
-    "image_url": "https://resize.indiatv.in/resize/newbucket/1200_675/2026/12/amit-shah-1798205064.webp",
-    "source_name": "INDIATV.IN"
   }
 ]
