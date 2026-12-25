@@ -34,7 +34,7 @@
   },
   {
     "link": "https://www.tv9hindi.com/world/sheikh-hasina-return-news-benapole-petrapole-border-bangladesh-4002903.html",
-    "title": "‘मैं लौटूंगी, 26 दिसंबर की रात पेट्रापोल पहुंचो, शेख हसीना के ऑडियो मैसेज से बांग्लादेश में हलचल, बॉर्डर पर सेना तैनात",
+    "title": "‘मैं लौटूंगी, 26 दिसंबर की रात पेट्रापोल पहुंचो’, शेख हसीना के ऑडियो मैसेज से बांग्लादेश में हड़कंप, बॉर्डर सील!",
     "description": "2024 के राजनीतिक विद्रोह के बाद शेख हसीना भारत आ गई थीं. नवंबर 2025 में उन्हें उनकी गैरमौजूदगी में मौत की सजा सुनाई गई थी. पिछले कुछ हफ्तों में राजनीतिक हिंसा में कई लोगों की मौत की खबरें आई हैं.",
     "categories": [
       "World"
@@ -146,6 +146,17 @@
     "source_name": "TV9HINDI.COM"
   },
   {
+    "link": "https://www.aajtak.in/world/story/us-companies-foreign-jobs-trump-order-impact-on-indian-gcc-centers-ntc-acwi-dskc-2730275-2026-12-25?utm_source=rssfeed",
+    "title": "ट्रंप के नए आदेश से भारत के GCC उद्योग पर संकट? जानिए क्यों है टेंशन",
+    "description": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने विदेशी कर्मचारियों की भर्ती और इमिग्रेशन नियमों के बाद अब अमेरिकी कंपनियों की विदेशों में नौकरियों पर सख्ती करने का फैसला किया है. ट्रंप ने अधिकारियों को निर्देश दिए हैं कि वे यह जांचें कि अमेरिकी कंपनियां कितनी नौकरियां विदेशों में भेज रही हैं और क्या सरकार सरकारी ठेके लेने वाली कंपनियों को ऐसा करने से रोक सकती है.",
+    "categories": [
+      "World"
+    ],
+    "pub_date": "2026-12-24T23:25:10+00:00",
+    "image_url": null,
+    "source_name": "AAJTAK.IN"
+  },
+  {
     "link": "https://www.amarujala.com/india-news/today-news-updates-bengal-acb-arrest-gst-officer-for-taking-bribe-2026-12-25",
     "title": "न्यूज अपडेट्स: इंडिगो ने रियाद की उड़ानों पर रोक 15 तक बढ़ाई; गोधरा कांड के बाद हुए दंगे आगजनी के 11 आरोपी बरी",
     "description": "आज की खबरें: छह लाख रुपये की रिश्वत लेते हुए जीएसटी अधिकारी गिरफ्तार, बंगाल एसीबी ने की कार्रवाई",
@@ -155,6 +166,18 @@
     "pub_date": "2026-12-24T23:01:23+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
+  },
+  {
+    "link": "https://www.aajtak.in/world/story/us-christmas-storm-flights-cancelled-delayed-east-coast-weather-impact-ntc-acwi-dskc-2730274-2026-12-25?utm_source=rssfeed",
+    "title": "क्रिसमस पर अमेरिका में तूफान का कहर, 3300 उड़ानें लेट और 490 से ज्यादा रद्द",
+    "description": "क्रिसमस के मौके पर अमेरिका में तूफान के कारण पूर्वी तट सहित कई इलाकों में भारी बारिश और तेज हवाओं से हवाई सेवाएं बुरी तरह प्रभावित हुई हैं. हजारों उड़ानों में देरी हुई है और कई उड़ानें रद्द भी की गई. न्यूयॉर्क, न्यू जर्सी के एयरपोर्ट सबसे ज्यादा प्रभावित हुए हैं.",
+    "categories": [
+      "Breaking News",
+      "World"
+    ],
+    "pub_date": "2026-12-24T22:45:26+00:00",
+    "image_url": null,
+    "source_name": "AAJTAK.IN"
   },
   {
     "link": "https://www.aajtak.in/world/story/donald-trump-delays-2028-presidential-election-decision-republican-leadership-uncertain-ntc-acwi-dskc-2730273-2026-12-25?utm_source=rssfeed",
@@ -173,6 +196,7 @@
     "title": "अमेरिका में क्रिसमस ईव पर तूफान का कहर: हजारों उड़ानें प्रभावित, बर्फबारी और बाढ़ से थमा सफर",
     "description": "अमेरिका में क्रिसमस ईव पर आए बर्फीले तूफान और भारी बारिश ने छुट्टियों के जश्न में खलल डाल दिया है. कहीं एक फुट तक बर्फ जमने से सड़कें बंद हो गईं, तो कहीं बाढ़ के पानी में गाड़ियां डूब गईं.",
     "categories": [
+      "Breaking News",
       "World"
     ],
     "pub_date": "2026-12-24T22:03:34+00:00",
@@ -2267,28 +2291,5 @@
     "pub_date": "2026-12-24T14:06:00+00:00",
     "image_url": "https://resize.indiatv.in/resize/newbucket/1200_675/2026/12/ashwini-vaishnaw-1-1798120762.webp",
     "source_name": "INDIATV.IN"
-  },
-  {
-    "link": "https://www.indiatv.in/india/national/pm-modi-spoke-with-nepal-pm-balendra-shah-over-phone-took-update-on-major-decisions-taken-last-month-2026-12-24-1261426",
-    "title": "PM मोदी ने नेपाल के पीएम बालेंद्र शाह से फोन पर की बात, पिछले महीने हुए बड़े फैसलों का लिया अपडेट",
-    "description": "प्रधानमंत्री नरेंद्र मोदी ने नेपाल के प्रधानमंत्री बालेंद्र शाह से फोन पर बातचीत की। दोनों नेताओं ने पिछले महीने शाह की भारत यात्रा के दौरान लिए गए फैसलों की प्रगति की समीक्षा की।",
-    "categories": [
-      "Breaking News",
-      "National"
-    ],
-    "pub_date": "2026-12-24T14:04:00+00:00",
-    "image_url": "https://resize.indiatv.in/resize/newbucket/1200_675/2026/12/pm-modi-5-1798120879.webp",
-    "source_name": "INDIATV.IN"
-  },
-  {
-    "link": "https://www.aajtak.in/auto/news/story/delhi-caqm-polluting-vehicles-diesel-auto-phase-out-scrapping-incentives-auam-rptc-2729976-2026-12-24?utm_source=rssfeed",
-    "title": "पेट्रोल पंप पर कैमरे, डीजल ऑटो होंगे बंद, दिल्ली का एक्शन प्लान",
-    "description": "दिल्ली एनसीआर में पॉल्यूशन कंट्रोल करने के लिए बड़ी तैयारी की जा रही है.  इसके लिए सीएक्यूएम ने एक बैठक की है, जिसमें पॉल्यूशन फैलाने वाली गाड़ियों पर रोक, पेट्रोल पंप पर कैमरे, डीजल ऑटो को बंद करने और कई दूसरी कार्रवाई को तेज करने के निर्देश दिए गए हैं. आइए जानते हैं क्या है पूरा मामला.",
-    "categories": [
-      "Technology"
-    ],
-    "pub_date": "2026-12-24T14:03:46+00:00",
-    "image_url": null,
-    "source_name": "AAJTAK.IN"
   }
 ]
