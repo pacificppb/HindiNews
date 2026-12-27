@@ -1,5 +1,41 @@
 [
   {
+    "link": "https://www.tv9hindi.com/technology/gemini-can-search-android-texts-what-stays-private-4004856.html",
+    "title": "आपके फोन के मैसेज तक पहुंचेगा Google Gemini, जानें क्या पढ़ पाएगा और क्या रहेगा प्राइवेट",
+    "description": "Google Gemini अब Google Messages की पुरानी चैट सर्च कर सकेगा. इससे अपॉइंटमेंट, पते और जरूरी जानकारी ढूंढना आसान होगा. जानें इस फीचर की उपलब्धता और प्राइवेसी से जुड़ी जरूरी बातें.",
+    "categories": [
+      "Technology"
+    ],
+    "pub_date": "2026-12-27T10:22:15+00:00",
+    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/google-gemini-1.jpg",
+    "source_name": "TV9HINDI.COM"
+  },
+  {
+    "link": "https://www.patrika.com/entertainment-news/kapil-show-piyush-mishra-confronts-sunil-grover-mimicry-21335085",
+    "title": "‘क्या तुमने मेरी मिमिक्री की थी?’ पीयूष मिश्रा ने सुनील ग्रोवर को पकड़ा, कॉमेडियन के जवाब ने हंसाया",
+    "description": "Sunil Grover Mimicry: 'द ग्रेट इंडियन कपिल शो' में सुनील ग्रोवर जब किसी सितारे का रूप धरते हैं, तो हंसी रोकना मुश्किल हो जाता है। कुछ हफ्ते पहले उन्होंने पीयूष मिश्रा की ऐसी नकल की थी कि इंटरनेट पर छा गए। अब मजेदार बात ये है कि असली पीयूष मिश्रा खुद शो में पहुंच गए हैं।",
+    "categories": [
+      "Breaking News",
+      "Entertainment",
+      "Technology"
+    ],
+    "pub_date": "2026-12-27T10:21:37+00:00",
+    "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/The-Great-Indian-Kapil-Show.webp",
+    "source_name": "PATRIKA.COM"
+  },
+  {
+    "link": "https://www.tv9hindi.com/state/delhi-ncr/dwarka-north-murder-man-shot-dead-returning-from-gym-police-probe-shambhu-jha-killing-4004917.html",
+    "title": "दिल्ली में जिम से लौट रहे 48 साल के शख्स की हत्या, बदमाशों ने मारी गोली",
+    "description": "दिल्ली के द्वारका नार्थ में रविवार को शंभू झा नामक शख्स की गोली मारकर हत्या कर दी गई. जिम से लौटते समय तीन बदमाशों ने उन पर फायरिंग की. अस्पताल ले जाने पर डॉक्टरों ने मृत घोषित किया.",
+    "categories": [
+      "Breaking News",
+      "National"
+    ],
+    "pub_date": "2026-12-27T10:20:58+00:00",
+    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/delhi-news-1280-720-71.jpg",
+    "source_name": "TV9HINDI.COM"
+  },
+  {
     "link": "https://www.livehindustan.com/national/sheikh-hasina-will-not-extradite-if-charges-political-india-reminds-bangladesh-of-the-rules-and-laws-201798365676730.html",
     "title": "शेख हसीना को वापस नहीं भेजा जाएगा, अगर... भारत ने बांग्लादेश को याद दिलाए नियम-कानून",
     "description": "भारत के विदेश मंत्रालय (MEA) के दिशानिर्देशों और प्रत्यर्पण अधिनियम के तहत कई आधारों पर किसी देश की प्रत्यर्पण मांग को ठुकराया जा सकता है।",
@@ -49,10 +85,9 @@
   },
   {
     "link": "https://www.aajtak.in/education/career/story/mohammad-shami-joins-rld-politics-beginning-ngix-dskc-2732296-2026-12-27?utm_source=rssfeed",
-    "title": "10वीं पास, 15 की उम्र से क्रिकेट... अब राजनीति में किस्मत आजमाएंगे शमी",
+    "title": "कितने पढ़े-लिखे हैं क्रिकेटर मोहम्मद शमी? अब राजनीति में हो रही है चर्चा",
     "description": "भारतीय क्रिकेट टीम के तेज गेंदबाज मोहम्मद शमी ने क्रिकेट की पिच के बाद अपनी नई सियासी पारी शुरू कर दी है. उन्होंने राष्ट्रीय लोकदल (RLD) में शामिल हो गए हैं. लेकिन क्या आपको पता है कि उन्होंने 10वीं में पढ़ाई छोड़ दी थी. उस समय उनके पिता ने उनका साथ दिया था.",
     "categories": [
-      "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-27T10:06:34+00:00",
@@ -118,12 +153,24 @@
   {
     "link": "https://www.indiatv.in/maharashtra/palghar-sadhu-lynching-case-thane-court-issues-non-bailable-warrants-against-39-accused-2026-12-27-1261809",
     "title": "पालघर साधु हत्याकांड में 39 आरोपियों पर शिकंजा, अदालत ने जारी किया गैर-जमानती वारंट",
-    "description": "पालघर साधु हत्याकांड को लेकर बड़ा अपडेट आया है। ठाणे की अदालत ने 2020 के पालघर साधु हत्याकांड में 39 आरोपियों के खिलाफ गैर-जमानती वारंट जारी किया है।",
+    "description": "पालघर साधु मर्डर केस में 39 आरोपियों के खिलाफ ठाणे की अदालत ने गैर-जमानती वारंट जारी कर दिया है। इस मामले में मई 2020 तक गिरफ्तार आरोपियों की संख्या 115 हो गई थी।",
     "categories": [
       "National"
     ],
     "pub_date": "2026-12-27T09:59:00+00:00",
     "image_url": "https://resize.indiatv.in/resize/newbucket/1200_675/2026/12/palghar-sadhu-case-1798366150.webp",
+    "source_name": "INDIATV.IN"
+  },
+  {
+    "link": "https://www.indiatv.in/sports/cricket/sri-lanka-dealt-a-double-blow-ahead-of-the-final-t20i-against-india-in-pune-dushmantha-chameera-and-binura-fernando-ruled-out-due-to-unfitness-2026-12-27-1261808",
+    "title": "आखिरी T20I से पहले श्रीलंका को लगा दोहरा झटका, चमीरा-फर्नांडो अनफिट होने की वजह से हुए बाहर",
+    "description": "भारत और श्रीलंका के बीच खेली जा रही तीन मैचों की टी20 सीरीज का आखिरी मुकाबला पुणे के स्टेडियम में खेला जाएगा, जिसमें उससे पहले श्रीलंकाई टीम को दोहरा झटका लगा है।",
+    "categories": [
+      "Breaking News",
+      "Sports"
+    ],
+    "pub_date": "2026-12-27T09:54:00+00:00",
+    "image_url": "https://resize.indiatv.in/resize/newbucket/1200_675/2026/12/sri-lanka-cricket-team-9-1798364299.webp",
     "source_name": "INDIATV.IN"
   },
   {
@@ -143,6 +190,7 @@
     "title": "बिहार के शख्स की दिल्ली में हत्‍या, जिम से लौटते समय बदमाशों ने मारी गोलियां ... मौके पर ही मौत",
     "description": "दिल्ली के द्वारका में 48 साल के व्‍यक्‍ति की हत्‍या.",
     "categories": [
+      "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-27T09:52:53+00:00",
@@ -218,6 +266,18 @@
     "pub_date": "2026-12-27T09:48:01+00:00",
     "image_url": null,
     "source_name": "AAJTAK.IN"
+  },
+  {
+    "link": "https://www.indiatv.in/paisa/business/fpis-have-pulled-rs-1-06-lakh-crore-out-of-the-stock-market-this-year-find-out-what-the-sentiment-of-foreign-investors-might-be-like-in-2027-2026-12-27-1261807",
+    "title": "FPIs ने इस साल शेयर बाजार से 1.06 लाख करोड़ रुपये निकाले, जानें 2027 में कैसा रह सकता है विदेशी निवेशकों का मूड",
+    "description": "कंपनियों की आमदनी में सुधार की उम्मीद और वैश्विक अनिश्चितताओं में कमी आने की संभावना से 2027 में विदेशी निवेशकों के फिर से लिवाल बनने की उम्मीद बंधी है।",
+    "categories": [
+      "Breaking News",
+      "Business"
+    ],
+    "pub_date": "2026-12-27T09:47:00+00:00",
+    "image_url": "https://resize.indiatv.in/resize/newbucket/1200_675/2026/12/dollars-freepik-1798364840.webp",
+    "source_name": "INDIATV.IN"
   },
   {
     "link": "https://www.aajtak.in/sports/cricket/story/ind-vs-sl-3rd-t20i-dushmantha-chameera-and-binura-fernando-ruled-out-aksp-dskc-2732259-2026-12-27?utm_source=rssfeed",
@@ -533,6 +593,17 @@
     "source_name": "PRABHATKHABAR.COM"
   },
   {
+    "link": "https://www.indiatv.in/madhya-pradesh/businessman-son-murdered-in-jabalpur-for-the-sake-of-2-crores-victim-partially-burnt-body-found-in-drain-2026-12-27-1261803",
+    "title": "2 करोड़ के लालच में कारोबारी के बेटे की हत्या, अधजली हालत में नाले में मिला आगम का शव, 2 दिन तक मांगते रहे पैसे",
+    "description": "जबलपुर में हार्डवेयर कारोबारी के 28 वर्षीय बेटे आगम जैन के अपहरण के बाद 2 करोड़ की फिरौती की मांग की गई थी। लेकिन, 2 दिन तक फिरौती की रकम नहीं मिलने के बाद अपहरणकर्ताओं ने आगम की हत्या कर दी।",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-27T09:27:00+00:00",
+    "image_url": "https://resize.indiatv.in/resize/newbucket/1200_675/2026/12/new-project-2026-12-27t143912-1798363599.webp",
+    "source_name": "INDIATV.IN"
+  },
+  {
     "link": "https://www.aajtak.in/technology/tech-news/story/airtel-99-49-data-plans-validity-increased-prym-dskc-2732262-2026-12-27?utm_source=rssfeed",
     "title": "Airtel के ₹99 और ₹49 प्लान की वैलिडिटी बढ़ी, जानें नया फायदा",
     "description": "Airtel के ₹99 और ₹49 वाले डेटा पैक में ऐसा बदलाव हुआ है, जिससे ग्राहकों को अब पहले से ज्यादा दिनों तक इंटरनेट इस्तेमाल करने का मौका मिलेगा. लेकिन इस नए फायदे के साथ एक शर्त भी है. आखिर किन राज्यों के ग्राहकों को मिलेगा इसका फायदा और कितनी बदली वैलिडिटी?",
@@ -655,6 +726,7 @@
     "title": "ट्रक में 794 KG गांजा भरकर निकला था, भोपाल से पकड़ा गया आरोपी",
     "description": "ओडिशा में एक कंटेनर ट्रक से 794.4 किलो गांजा मिला तो उसका ड्राइवर भाग निकला. पुलिस ने उसके 17 साल के हेल्पर को पकड़ लिया था. अब राजस्थान के महेंद्र सिंह राजपूत उर्फ ठाकुर को भोपाल में एक ट्रेन से गिरफ्तार किया गया है.",
     "categories": [
+      "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-27T09:16:26+00:00",
@@ -2252,75 +2324,5 @@
     "pub_date": "2026-12-27T07:05:18+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
-  },
-  {
-    "link": "https://www.indiatv.in/paisa/business/trial-runs-have-begun-on-the-krishna-park-extension-deepali-chowk-section-of-the-magenta-line-metro-the-6-km-long-corridor-will-feature-6-stations-2026-12-27-1261781",
-    "title": "मैजेंटा लाइन के कृष्णा पार्क एक्सटेंशन-दीपाली चौक सेक्शन पर ट्रायल रन शुरू, 6 KM लंबे कॉरिडोर में होंगे 6 स्टेशन",
-    "description": "इस सेक्शन के खुलने से मैजेंटा लाइन का विस्तार लगभग 55 किलोमीटर तक हो जाएगा, जिसमें कुल 39 स्टेशन होंगे। इसके साथ ही, दिल्ली मेट्रो का कुल नेटवर्क भी बढ़कर 422 किलोमीटर हो जाएगा, जिसमें 309 स्टेशन शामिल होंगे।",
-    "categories": [
-      "Business"
-    ],
-    "pub_date": "2026-12-27T07:05:00+00:00",
-    "image_url": "https://resize.indiatv.in/resize/newbucket/1200_675/2026/12/metro-delhi-pti-1798355077.webp",
-    "source_name": "INDIATV.IN"
-  },
-  {
-    "link": "https://www.aajtak.in/entertainment/bollywood-news/story/raghav-juyal-struggle-rejected-from-dance-india-dance-to-king-bollywood-ott-tv-debut-journey-tmovf-dskc-2725171-2026-12-27?utm_source=rssfeed",
-    "title": "झेला रिजेक्शन, बने &#039;स्लो मोशन किंग&#039;, &#039;KING&#039; में राघव का धमाका",
-    "description": "कभी डांस शो में रिजेक्शन झेलने वाले राघव जुयाल ने अपनी मेहनत और अनोखे अंदाज से 'स्लो मोशन किंग' बनकर सबका दिल जीता है. डांस रियलिटी शो से टीवी होस्टिंग और फिर बॉलीवुड-ओटीटी तक का सफर तय करने के बाद अब वो 'किंग' फिल्म में अपनी धुआंधार एक्टिंग से धमाल मचाते नजर आए.",
-    "categories": [
-      "Breaking News",
-      "Entertainment"
-    ],
-    "pub_date": "2026-12-27T07:00:11+00:00",
-    "image_url": null,
-    "source_name": "AAJTAK.IN"
-  },
-  {
-    "link": "https://www.livehindustan.com/national/first-arrest-in-cyber-fraud-case-involving-bank-of-maharashtra-couple-apprehended-in-pune-201798354395505.html",
-    "title": "बैंक ऑफ महाराष्ट्र से साइबर ठगी मामले में पहली गिरफ्तारी, कपल दबोचे गए; बिहार से भी लिंक",
-    "description": "इन्होंने पहले शेयर बाजार और क्रिप्टोकरेंसी में ट्रेडिंग के लिए एक कंपनी भी बनाई थी। पुलिस रिकॉर्ड में श्रुति बाफना के खिलाफ पहले से ही दूसरे राज्यों में धोखाधड़ी के मामले दर्ज हैं।",
-    "categories": [
-      "Breaking News",
-      "National"
-    ],
-    "pub_date": "2026-12-27T06:57:07+00:00",
-    "image_url": "https://www.livehindustan.com/lh-img/smart/img/2026/12/27/1200x900/bank_cyber_fraud_1747454631026_1798354546939_Zv43_df883cda-ef1e-41c5-ad4b-ba5639b764fd_m1nM.JPG",
-    "source_name": "LIVEHINDUSTAN.COM"
-  },
-  {
-    "link": "https://www.tv9hindi.com/sports/cricket-news/virat-kohli-kabili-trip-family-vacation-fans-controversy-incident-4004700.html",
-    "title": "कार रोकी, पीटने लगे शीशे…फैंस की हरकत देख भड़के विराट कोहली, बताया बच्चों के साथ क्या हुआ?",
-    "description": "विराट कोहली की नाराजगी उन फैंस से है, जिन्होंने ट्रिप के दौरान उनकी कार रोकी. उनके कार के शीशों से चिपक गए और उस पर ठोकर मारने लगे.",
-    "categories": [
-      "Breaking News",
-      "Sports"
-    ],
-    "pub_date": "2026-12-27T06:56:23+00:00",
-    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/virat-angry.jpg",
-    "source_name": "TV9HINDI.COM"
-  },
-  {
-    "link": "https://www.indiatv.in/jammu-and-kashmir/highway-close-flights-cancelled-in-kashmir-railways-steps-transports-11000-passengers-to-safety-2-special-trains-2026-12-27-1261779",
-    "title": "कश्मीर में हाईवे बंद, उड़ानें रद्द, रेलवे ने संभाला मोर्चा, 11000 यात्रियों को पहुंचाया सुरक्षित",
-    "description": "जम्मू मंडल ने 26 दिसंबर को श्रीनगर से कटड़ा के लिए दो विशेष ट्रेनें चलाईं हैं। इसके साथ ही रेलवे की ओर से कहा गया है कि 27 दिसंबर को भी एक विशेष ट्रेन चलाई जाएगी। जरूरत पड़ने पर अतिरिक्त सेवाएं भी शुरू की जा सकती हैं।",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-27T06:55:00+00:00",
-    "image_url": "https://resize.indiatv.in/resize/newbucket/1200_675/2026/12/special-train-1798354243.webp",
-    "source_name": "INDIATV.IN"
-  },
-  {
-    "link": "https://www.aajtak.in/business/utility/story/india-banking-cyber-alert-how-to-protect-savings-right-now-cash-limits-safety-guide-tuta-dskc-2732196-2026-12-27?utm_source=rssfeed",
-    "title": "7 बैकों से उड़े पैसे, अब सेफ क्या... घर में कितना कैश रख सकते?",
-    "description": "Cyber Safety Tips: साइबर अटैक के कई मामले सामने आ रहे हैं. जिसके बाद सोशल मीडिया पर लोग तरह-तरह की सलाह दे रहे हैं, ज्यादातर लोग डराने वाली बात कर रहे हैं, लेकिन ऐसी कोई भयावह स्थिति नहीं है. आम आदमी को बिल्कुल नहीं घबराना चाहिए.",
-    "categories": [
-      "Breaking News",
-      "Business"
-    ],
-    "pub_date": "2026-12-27T06:54:57+00:00",
-    "image_url": null,
-    "source_name": "AAJTAK.IN"
   }
 ]
