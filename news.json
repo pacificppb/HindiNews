@@ -1,16 +1,5 @@
 [
   {
-    "link": "https://www.amarujala.com/india-news/two-dams-have-deficiencies-that-may-lead-to-dam-failure-259-have-major-deficiencies-centre-2026-12-29",
-    "title": "देश के दो बांधों के टूटने का खतरा: 259 में मिलीं बड़ी खामियां; सरकार ने राज्यसभा में क्या जानकारी दी?",
-    "description": "देश के दो बांधों के टूटने का खतरा: 259 में मिलीं बड़ी खामियां; सरकार ने राज्यसभा में क्या जानकारी दी?",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-28T20:01:13+00:00",
-    "image_url": null,
-    "source_name": "AMARUJALA.COM"
-  },
-  {
     "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-29",
     "title": "पढ़ें 29 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
     "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
@@ -18,7 +7,18 @@
       "Breaking News",
       "National"
     ],
-    "pub_date": "2026-12-28T20:00:14+00:00",
+    "pub_date": "2026-12-28T20:30:41+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
+    "link": "https://www.amarujala.com/india-news/two-dams-have-deficiencies-that-may-lead-to-dam-failure-259-have-major-deficiencies-centre-2026-12-29",
+    "title": "देश के दो बांधों के टूटने का खतरा: 259 में मिलीं बड़ी खामियां; सरकार ने राज्यसभा में क्या जानकारी दी?",
+    "description": "देश के दो बांधों के टूटने का खतरा: 259 में मिलीं बड़ी खामियां; सरकार ने राज्यसभा में क्या जानकारी दी?",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-28T20:01:13+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
   },
@@ -1272,7 +1272,6 @@
     "title": "पाकिस्तान और अफ़ग़ानिस्तान क्या बड़े सैन्य टकराव की ओर बढ़ रहे हैं?",
     "description": "पाकिस्तान ने अफ़ग़ानिस्तान के बरमल ज़िले में हवाई हमला किया. इसके बाद अफ़ग़ान तालिबान ने उत्तरी वज़ीरिस्तान में जवाबी हवाई कार्रवाई का दावा किया. ऐसे में सवाल है कि क्या दोनों देश बड़े सैन्य टकराव की ओर बढ़ रहे हैं?",
     "categories": [
-      "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-28T15:50:41+00:00",
