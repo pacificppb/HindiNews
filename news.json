@@ -1,16 +1,5 @@
 [
   {
-    "link": "https://www.amarujala.com/india-news/personnel-acted-in-accordance-with-law-suvendu-on-truck-driver-s-death-in-police-firing-2026-12-29",
-    "title": "ट्रक चालक मौत मामला: सीएम शुभेंदु अधिकारी ने किया पुलिस का बचाव, बोले- कानून के मुताबिक हुई कार्रवाई",
-    "description": "ट्रक चालक मौत मामला: सीएम शुभेंदु अधिकारी ने किया पुलिस का बचाव, बोले- कानून के मुताबिक हुई कार्रवाई",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-28T21:16:49+00:00",
-    "image_url": null,
-    "source_name": "AMARUJALA.COM"
-  },
-  {
     "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-29",
     "title": "पढ़ें 29 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
     "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
@@ -18,7 +7,18 @@
       "Breaking News",
       "National"
     ],
-    "pub_date": "2026-12-28T21:00:14+00:00",
+    "pub_date": "2026-12-28T21:30:43+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
+    "link": "https://www.amarujala.com/india-news/personnel-acted-in-accordance-with-law-suvendu-on-truck-driver-s-death-in-police-firing-2026-12-29",
+    "title": "ट्रक चालक मौत मामला: सीएम शुभेंदु अधिकारी ने किया पुलिस का बचाव, बोले- कानून के मुताबिक हुई कार्रवाई",
+    "description": "ट्रक चालक मौत मामला: सीएम शुभेंदु अधिकारी ने किया पुलिस का बचाव, बोले- कानून के मुताबिक हुई कार्रवाई",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-28T21:16:49+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
   },
@@ -1508,7 +1508,6 @@
     "title": "क्यूबा पर हमले के बाद बोले ट्रंप, 'हमारा काम अभी ख़त्म नहीं हुआ है'",
     "description": "अमेरिका के राष्ट्रपति डोनाल्ड ट्रंप ने कहा है कि अमेरिकी सेना ने क्यूबा की राजधानी हवाना में सैन्य ठिकानों और नौसैनिक शिपयार्ड को निशाना बनाया है. उन्होंने क्यूबा को और बड़े हमले की चेतावनी भी दी है.",
     "categories": [
-      "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-28T15:30:53+00:00",
