@@ -4,9 +4,10 @@
     "title": "पढ़ें 29 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
     "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
     "categories": [
+      "Breaking News",
       "National"
     ],
-    "pub_date": "2026-12-29T07:00:13+00:00",
+    "pub_date": "2026-12-28T19:31:32+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
   },
@@ -785,6 +786,17 @@
     "pub_date": "2026-12-28T16:45:25+00:00",
     "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/begusarai-news.jpg",
     "source_name": "TV9HINDI.COM"
+  },
+  {
+    "link": "https://www.patrika.com/world-news/china-rare-earth-dominance-global-supply-chain-report-21347461",
+    "title": "चीन का रेयर अर्थ पर दबदबा वैश्विक सप्लाई चेन के लिए खतरा, कारोबार में निष्पक्ष प्रतिस्पर्धा पर भी असर: रिपोर्ट",
+    "description": "China News: रेयर अर्थ एलिमेंट्स के प्रसंस्करण और रिफाइनिंग पर चीन का बढ़ता दबदबा वैश्विक सप्लाई चेन के लिए चुनौती बन सकता है। इससे महत्वपूर्ण खनिजों पर निर्भर उद्योगों की लागत बढ़ने और दूसरे देशों की कंपनियों के लिए प्रतिस्पर्धा मुश्किल होने की आशंका है। मेकांग न्यूज की एक नई रिपोर्ट में यह बात कही गई है।",
+    "categories": [
+      "World"
+    ],
+    "pub_date": "2026-12-28T16:45:11+00:00",
+    "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/China-News.webp",
+    "source_name": "PATRIKA.COM"
   },
   {
     "link": "https://www.indiatv.in/uttar-pradesh/cm-yogi-adityanath-ayodhya-and-azamgarh-visit-on-tuesday-will-distribute-scooters-and-tablets-to-students-2026-12-28-1262017",
@@ -2300,17 +2312,5 @@
     "pub_date": "2026-12-28T13:50:14+00:00",
     "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/up-news-1280-720-2026-12-28t185317.729.jpg",
     "source_name": "TV9HINDI.COM"
-  },
-  {
-    "link": "https://www.prabhatkhabar.com/sports/steve-smith-retirement-before-india-tour-bgt",
-    "title": "भारत दौरे से पहले टेस्ट क्रिकेट से संन्यास लेंगे स्टीव स्मिथ? ऑस्ट्रेलिया में तेज हुई चर्चा",
-    "description": "न्यूजीलैंड के खिलाफ टेस्ट सीरीज के बाद स्टीव स्मिथ संन्यास ले सकते हैं. ऑस्ट्रेलियाई मीडिया की रिपोर्ट के बाद उनके भारत दौरे पर खेलने को लेकर सवाल उठने लगे हैं.\nThe post भारत दौरे से पहले टेस्ट क्रिकेट से संन्यास लेंगे स्टीव स्मिथ? ऑस्ट्रेलिया में तेज हुई चर्चा appeared first on Prabhat Khabar.",
-    "categories": [
-      "Breaking News",
-      "Sports"
-    ],
-    "pub_date": "2026-12-28T13:48:35+00:00",
-    "image_url": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/28/1798465147603/sizes/steve-smith-423be0-hero.webp",
-    "source_name": "PRABHATKHABAR.COM"
   }
 ]
