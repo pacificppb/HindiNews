@@ -22,17 +22,6 @@
     "source_name": "AMARUJALA.COM"
   },
   {
-    "link": "https://www.amarujala.com/india-news/illigal-mining-not-controlled-despite-use-of-satellite-drone-gps-parliament-committee-uncovered-2026-12-31",
-    "title": "अवैध खनन: जमीन के नीचे मची लूट, ऊपर निगरानी में सुस्ती; सैटेलाइट से मिले सुराग",
-    "description": "खनन: जमीन के नीचे मची लूट, ऊपर निगरानी में सुस्ती; सैटेलाइट से मिले सुराग",
-    "categories": [
-      "National"
-    ],
-    "pub_date": "2026-12-30T22:23:32+00:00",
-    "image_url": null,
-    "source_name": "AMARUJALA.COM"
-  },
-  {
     "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-31",
     "title": "पढ़ें 31 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
     "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
@@ -40,7 +29,18 @@
       "Breaking News",
       "National"
     ],
-    "pub_date": "2026-12-30T22:00:27+00:00",
+    "pub_date": "2026-12-30T22:30:24+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
+    "link": "https://www.amarujala.com/india-news/illigal-mining-not-controlled-despite-use-of-satellite-drone-gps-parliament-committee-uncovered-2026-12-31",
+    "title": "अवैध खनन: जमीन के नीचे मची लूट, ऊपर निगरानी में सुस्ती; सैटेलाइट से मिले सुराग",
+    "description": "खनन: जमीन के नीचे मची लूट, ऊपर निगरानी में सुस्ती; सैटेलाइट से मिले सुराग",
+    "categories": [
+      "National"
+    ],
+    "pub_date": "2026-12-30T22:23:32+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
   },
@@ -198,7 +198,6 @@
     "title": "Aaj Ki Taaja Khabar Live Updates: राष्ट्रपति द्रौपदी मुर्मू आज जनजातीय राष्ट्रीय खेल-कूद प्रतियोगिता का करेंगी उद्घाटन",
     "description": "राष्ट्रपति द्रौपदी मुर्मू आज जनजातीय राष्ट्रीय खेल-कूद प्रतियोगिता का उद्घाटन करेंगी. यूपी के सीएम योगी आदित्यनाथ आगरा के टाटा ग्राउंड में एक विशाल कार्यक्रम में शामिल होंगे.",
     "categories": [
-      "Breaking News",
       "National"
     ],
     "pub_date": "2026-12-30T18:30:27+00:00",
