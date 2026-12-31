@@ -4,9 +4,10 @@
     "title": "पढ़ें 1 जनवरी के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
     "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
     "categories": [
+      "Breaking News",
       "National"
     ],
-    "pub_date": "2027-01-01T07:00:13+00:00",
+    "pub_date": "2026-12-31T19:32:03+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
   },
@@ -101,7 +102,7 @@
       "National"
     ],
     "pub_date": "2026-12-31T18:29:39+00:00",
-    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/new-year-2027-6.jpg",
+    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/happy-new-year-2027-1.jpg",
     "source_name": "TV9HINDI.COM"
   },
   {
@@ -1394,6 +1395,17 @@
     "source_name": "LIVEHINDUSTAN.COM"
   },
   {
+    "link": "https://www.patrika.com/world-news/bangladesh-violence-42-killed-25000-arrested-sheikh-hasina-return-21382451",
+    "title": "बांग्लादेश में हसीना की वापसी की घोषणा के बाद हिंसा, 42 लोगों की मौत, करीब 25 हजार गिरफ्तार",
+    "description": "Sheikh Hasina: बांग्लादेश में पूर्व प्रधानमंत्री शेख हसीना की देश वापसी की घोषणा के बाद राजनीतिक तनाव और हिंसा बढ़ गई है। 17 नवंबर से 28 दिसंबर 2026 के बीच देश के अलग-अलग हिस्सों में हुई हिंसक घटनाओं, झड़पों और हमलों में कम से कम 42 लोगों की मौत हो गई। वहीं, नवंबर और दिसंबर के दौरान पुलिस ने करीब 25 हजार लोगों को गिरफ्तार किया है। इनमें बड़ी संख्या अवामी लीग के नेताओं और कार्यकर्ताओं की बताई जा रही है। यह जानकारी स्थानीय मीडिया रिपोर्टों के हवाले से सामने आई है।",
+    "categories": [
+      "World"
+    ],
+    "pub_date": "2026-12-31T15:15:07+00:00",
+    "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Sheikh-Hasina-5.webp",
+    "source_name": "PATRIKA.COM"
+  },
+  {
     "link": "https://www.tv9hindi.com/state/delhi-ncr/new-year-eve-in-delhi-metro-runs-till-one-am-check-schedule-lines-4009113.html",
     "title": "नए साल की रात घर लौटने की टेंशन खत्म! दिल्ली मेट्रो ने बढ़ाया ट्रेनों का समय; रात 1 बजे तक दौड़ेगी",
     "description": "नए साल की पूर्व संध्या पर दिल्ली मेट्रो ने यात्रियों को बड़ी राहत दी है. 31 दिसंबर को मेट्रो सेवाएं रात 1 बजे तक चलेंगी. अधिकांश लाइनों पर हर 20 मिनट में ट्रेनें मिलेंगी.",
@@ -2311,16 +2323,5 @@
     "pub_date": "2026-12-31T13:34:38+00:00",
     "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/lucknow-news-3.jpg",
     "source_name": "TV9HINDI.COM"
-  },
-  {
-    "link": "https://ndtv.in/world-news/who-are-baba-vanga-and-nostradamus-what-are-their-predictions-for-2027-12535463#publisher=newsstand",
-    "title": "कौन हैं बाबा वेंगा और नास्त्रेदमस; 2027 के लिए क्या है इनकी भविष्यवाणियां-दुनिया में मचने वाली है उथल-पुथल",
-    "description": "बाबा वेंगा और नास्त्रेदमस की कई भविष्यवाणियां सच साबित हुईं हैं. (फोटो-एनडीटीवी)",
-    "categories": [
-      "World"
-    ],
-    "pub_date": "2026-12-31T13:33:28+00:00",
-    "image_url": "https://c.ndtvimg.com/2026-12/h0eijadug_vanga-nostradamus_625x300_31_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-    "source_name": "NDTV.IN"
   }
 ]
