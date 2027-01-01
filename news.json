@@ -11,6 +11,18 @@
     "source_name": "AMARUJALA.COM"
   },
   {
+    "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2027-01-02",
+    "title": "पढ़ें 2 जनवरी के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
+    "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
+    "categories": [
+      "Breaking News",
+      "National"
+    ],
+    "pub_date": "2027-01-01T20:30:29+00:00",
+    "image_url": null,
+    "source_name": "AMARUJALA.COM"
+  },
+  {
     "link": "https://www.amarujala.com/india-news/today-news-updates-asaram-wife-laxmi-devi-dies-in-vadodara-gujarat-crime-politics-2027-01-02",
     "title": "आज की खबरें: तेंदुए के हमले में महिला की मौत से भड़के ग्रामीण, पुलिस और वन विभाग की टीम पर किया पथराव",
     "description": "आज की खबरें: वडोदरा में आसाराम की पत्नी लक्ष्मी देवी का निधन",
@@ -30,18 +42,6 @@
       "National"
     ],
     "pub_date": "2027-01-01T20:04:23+00:00",
-    "image_url": null,
-    "source_name": "AMARUJALA.COM"
-  },
-  {
-    "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2027-01-02",
-    "title": "पढ़ें 2 जनवरी के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
-    "description": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
-    "categories": [
-      "Breaking News",
-      "National"
-    ],
-    "pub_date": "2027-01-01T20:00:14+00:00",
     "image_url": null,
     "source_name": "AMARUJALA.COM"
   },
@@ -598,6 +598,17 @@
     "pub_date": "2027-01-01T16:54:00+00:00",
     "image_url": "https://resize.indiatv.in/resize/newbucket/1200_675/2027/01/india-tv-2027-01-01t220135-1798821106.webp",
     "source_name": "INDIATV.IN"
+  },
+  {
+    "link": "https://www.patrika.com/world-news/unifil-withdrawal-lebanon-2027-un-peacekeeping-mission-21393258",
+    "title": "लेबनान से UNIFIL की वापसी शुरू, 2027 के अंत तक पूरा होगा मिशन, 1978 से तैनात थी संयुक्त राष्ट्र की सेना",
+    "description": "UNIFIL Withdrawal Lebanon: लेबनान में संयुक्त राष्ट्र अंतरिम बल (UNIFIL) ने अपनी सैन्य मौजूदगी कम करने और देश से वापसी की प्रक्रिया शुरू कर दी है। संयुक्त राष्ट्र सुरक्षा परिषद से मिले मिशन का कार्यकाल 31 दिसंबर 2026 को समाप्त होने के बाद यह कदम उठाया गया है। संयुक्त राष्ट्र मिशन के मुताबिक, सैनिकों, उपकरणों और सुविधाओं को चरणबद्ध तरीके से हटाने की प्रक्रिया 2027 के अंत तक पूरी होने की उम्मीद है।",
+    "categories": [
+      "World"
+    ],
+    "pub_date": "2027-01-01T16:52:54+00:00",
+    "image_url": "https://cms.patrika.com/wp-content/uploads/2027/01/UNIFIL.webp",
+    "source_name": "PATRIKA.COM"
   },
   {
     "link": "https://www.aajtak.in/religion/news/story/nazar-dosh-upay-10-easy-ways-remedies-to-remove-evil-eye-protection-buri-nazar-utarne-ke-tarike-tviss-dskc-2736464-2027-01-01?utm_source=rssfeed",
@@ -2285,18 +2296,6 @@
     ],
     "pub_date": "2027-01-01T13:18:34+00:00",
     "image_url": "https://images.tv9hindi.com/wp-content/uploads/2026/12/sheikh-hasina-9.jpg",
-    "source_name": "TV9HINDI.COM"
-  },
-  {
-    "link": "https://www.tv9hindi.com/trending/from-a-middle-class-struggle-to-a-dollar-500k-openai-job-indian-professional-pays-off-family-home-loan-4009913.html",
-    "title": "बेटे को पढ़ाने के लिए पिता ने दांव पर लगाया फ्लैट, आज मिली ऐसी कामयाबी कि लौट आए कागज",
-    "description": "बचपन में पैसों की तंगी के चलते हर छोटी चीज में समझौता करने वाले एक भारतीय युवक ने OpenAI में 500K डॉलर की नौकरी हासिल की और जल्द ही अपने परिवार का कर्ज चुकाकर घर के कागज वापस ले आए.",
-    "categories": [
-      "Breaking News",
-      "Entertainment"
-    ],
-    "pub_date": "2027-01-01T13:16:38+00:00",
-    "image_url": "https://images.tv9hindi.com/wp-content/uploads/2027/01/loan-complete-father-dream.jpg",
     "source_name": "TV9HINDI.COM"
   }
 ]
